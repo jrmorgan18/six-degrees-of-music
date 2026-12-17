@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151216">
+    <meta name="description" content="Pick any artist or band and connect them to a target musician, one step at a time.">
+    <title>Six Degrees of Music</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/vinyl-192.png">
+    <link rel="apple-touch-icon" href="./icons/vinyl-192.png">
+    <link rel="stylesheet" href="./app/styles.css">
+    <script type="module" src="./app/main.js"></script>
+    <meta name="app-build" content="125ec2aa7e32ed2e">
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to game</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#play" aria-label="Six Degrees of Music, Play">
+          <img src="./icons/vinyl-192.png" width="36" height="36" alt="">
+          <span>Six Degrees<small>of Music</small></span>
+        </a>
+        <nav id="navigation" class="navigation" aria-label="Game modes"></nav>
+        <div class="top-tools">
+          <button class="streak-button" id="stats-button" type="button" aria-haspopup="dialog"></button>
+          <button class="icon-button theme-button" id="theme-button" type="button"></button>
+        </div>
+      </div>
+    </header>
+    <main id="content" class="shell" tabindex="-1">
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero-record" id="hero-record" aria-hidden="true"></div>
+        <div class="hero-wash"></div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker">The music connection game</p>
+          <h1 id="hero-title">Six Degrees of <em id="hero-name">Music</em></h1>
+          <p class="hero-description" id="hero-description">Pick any artist or band and follow the music to your target, one connection at a time.</p>
+          <div class="hero-actions">
+            <button class="button primary" type="button" data-action="choose-start" disabled>Pick an artist or band</button>
+            <button class="button" type="button" data-action="random-start" disabled>Surprise me</button>
+          </div>
+        </div>
+      </section>
+      <div id="game" aria-busy="true"><p class="loading">Finding the connections…</p></div>
+      <footer class="footer">
+        <span>Six Degrees of Music</span>
+        <span class="footer-links"><button type="button" class="text-button" data-action="credits">Photo credits</button>
+        <button type="button" class="text-button" data-action="help">How to play</button></span>
+      </footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Six Degrees of Music",
+  "short_name": "Six Degrees",
+  "description": "Pick any artist or band and connect them to a target musician, one step at a time.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151216",
+  "theme_color": "#151216",
+  "icons": [
+    { "src": "icons/vinyl-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/vinyl-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
