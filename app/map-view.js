@@ -20,7 +20,7 @@ export function createMapView({ graph, networks, photos, sheets, initials, descr
   const tip = element.querySelector('.map-tip');
   const pen = canvas.getContext('2d');
   canvas.setAttribute('aria-label',
-    `Map of ${graph.people.size} musicians in ${networks.genres.size} genres. The list on this page has the same musicians and counts.`);
+    `Map of ${graph.people.size.toLocaleString('en-US')} musicians in ${networks.genres.size} genres. The list on this page has the same musicians and counts.`);
 
   const regions = arrangeGenres(graph, networks);
   const pairs = genrePairs(networks);

@@ -731,7 +731,7 @@ function mapRankingPanel() {
   const label = genre ? escapeHtml(genreLabel(genre)) : 'all genres';
   return `<div class="connections-head">
       <div><h2 id="map-panel-title" tabindex="-1">Most connected</h2><p>In <strong>${label}</strong></p></div>
-      <span class="count">${genre ? networks.genres.get(genre).artists.length : graph.people.size} musicians</span>
+      <span class="count">${genre ? networks.genres.get(genre).artists.length : graph.people.size.toLocaleString('en-US')} musicians</span>
     </div>
     ${genre ? `<div class="map-scope" role="group" aria-label="Which connections to count">
       ${[['inside', 'Inside this genre'], ['all', 'With anyone']].map(([id, text]) =>
@@ -759,7 +759,7 @@ function mapPersonPanel() {
       <p>${escapeHtml(genreLabel(genre))}</p></div></div>
     <ul class="map-facts">
       <li><strong>${links.size}</strong><span>${links.size === 1 ? 'connection' : 'connections'}</span></li>
-      <li><strong>No. ${overall}</strong><span>of all ${graph.people.size}</span></li>
+      <li><strong>No. ${overall}</strong><span>of all ${graph.people.size.toLocaleString('en-US')}</span></li>
       <li><strong>${inGenre}</strong><span>inside ${escapeHtml(genreLabel(genre))}</span></li>
     </ul>
     <div class="explore-actions">${action('Open in Explore', 'explore-mapped', 'explore')}${person === start ? '' : action('Start from here', 'start-mapped', 'play')}</div>
@@ -804,7 +804,7 @@ function renderMap() {
     mapView.show({ genre: mapState.genre, person: mapState.person });
   }
   root.innerHTML = `<div class="mode-shell wide map-shell">
-    ${heading('The music map', `All ${graph.people.size} musicians, grouped by genre. Bigger circles have more connections.`, 'h1',
+    ${heading('The music map', `All ${graph.people.size.toLocaleString('en-US')} musicians, grouped by genre. Bigger circles have more connections.`, 'h1',
     `<label class="map-filter">Genre <select id="map-genre"><option value="">All genres</option>
       ${[...networks.genres.values()].map(({ id, label, artists }) => `<option value="${id}">${escapeHtml(label)} (${artists.length})</option>`).join('')}
     </select></label>`)}
@@ -910,7 +910,7 @@ function updateStartResults() {
 function chooseStart() {
   startQuery = '';
   startLimit = startPage;
-  openDialog('Start from anyone', `<p>Pick any of ${graph.starts.length} artists and bands.</p>
+  openDialog('Start from anyone', `<p>Pick any of ${graph.starts.length.toLocaleString('en-US')} artists and bands.</p>
     ${searchField('start-search', 'Search artists and bands', startQuery, 'Search artists and bands…')}
     <div class="collection-switch" role="group" aria-label="Artist and band collections">
       ${startGroups.map(({ id, label }) => `<button type="button" class="button" data-action="start-group" data-id="${id}">${escapeHtml(label)}</button>`).join('')}

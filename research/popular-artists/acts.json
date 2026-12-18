@@ -1,0 +1,5213 @@
+{
+ "The Beatles": {
+  "page": "The Beatles",
+  "have": "b-the-beatles",
+  "why": [
+   [
+    "album",
+    2000,
+    "1",
+    "(13,000,000)"
+   ]
+  ],
+  "world": 600.0,
+  "us_albums": 183.0,
+  "us_singles": null
+ },
+ "Michael Jackson": {
+  "page": "Michael Jackson",
+  "have": "p-michael-jackson",
+  "why": [
+   [
+    "album",
+    1987,
+    "Bad",
+    "11,000,000"
+   ]
+  ],
+  "world": 500.0,
+  "us_albums": 90.0,
+  "us_singles": null
+ },
+ "Madonna": {
+  "page": "Madonna",
+  "have": "p-madonna",
+  "why": [
+   [
+    "album",
+    1990,
+    "The Immaculate Collection",
+    "11,000,000"
+   ]
+  ],
+  "world": 400.0,
+  "us_albums": 65.5,
+  "us_singles": null
+ },
+ "Led Zeppelin": {
+  "page": "Led Zeppelin",
+  "have": "b-led-zeppelin",
+  "why": [
+   [
+    "album",
+    1990,
+    "Led Zeppelin Boxed Set",
+    "2,500,000"
+   ]
+  ],
+  "world": 300.0,
+  "us_albums": 112.5,
+  "us_singles": null
+ },
+ "Rihanna": {
+  "page": "Rihanna",
+  "have": "p-rihanna",
+  "why": [
+   [
+    "single",
+    2010,
+    "Love the Way You Lie",
+    "13x"
+   ],
+   [
+    "single",
+    2012,
+    "Stay",
+    "12x"
+   ],
+   [
+    "single",
+    2016,
+    "Needed Me",
+    "12x"
+   ],
+   [
+    "single",
+    2011,
+    "We Found Love",
+    "11x"
+   ],
+   [
+    "single",
+    2016,
+    "Work",
+    "11x"
+   ],
+   [
+    "single",
+    2007,
+    "Umbrella",
+    "10x"
+   ],
+   [
+    "single",
+    2016,
+    "Love on the Brain",
+    "10x"
+   ],
+   [
+    "single",
+    2012,
+    "Diamonds",
+    "10x"
+   ]
+  ],
+  "world": 250.0,
+  "us_albums": 29.0,
+  "us_singles": 200.5
+ },
+ "Eminem": {
+  "page": "Eminem",
+  "have": "p-eminem",
+  "why": [
+   [
+    "album",
+    2000,
+    "The Marshall Mathers LP",
+    "(12,940,000)"
+   ],
+   [
+    "album",
+    2002,
+    "The Eminem Show",
+    "(10,700,000)"
+   ],
+   [
+    "album",
+    2005,
+    "Curtain Call: The Hits",
+    "(3,782,000)"
+   ],
+   [
+    "single",
+    2002,
+    "Lose Yourself",
+    "18x"
+   ],
+   [
+    "single",
+    2010,
+    "Love the Way You Lie",
+    "13x"
+   ],
+   [
+    "single",
+    2010,
+    "Not Afraid",
+    "11x"
+   ],
+   [
+    "single",
+    2006,
+    "Smack That",
+    "10x"
+   ]
+  ],
+  "world": 220.0,
+  "us_albums": 61.5,
+  "us_singles": 167.0
+ },
+ "Mariah Carey": {
+  "page": "Mariah Carey",
+  "have": "p-mariah-carey",
+  "why": [
+   [
+    "album",
+    1995,
+    "Daydream",
+    "(8,505,000)"
+   ],
+   [
+    "album",
+    1993,
+    "Music Box",
+    "(8,012,000)"
+   ],
+   [
+    "album",
+    1994,
+    "Merry Christmas",
+    "(5,700,000)"
+   ],
+   [
+    "single",
+    1994,
+    "All I Want for Christmas Is You",
+    "18x"
+   ]
+  ],
+  "world": 220.0,
+  "us_albums": 76.0,
+  "us_singles": null
+ },
+ "Whitney Houston": {
+  "page": "Whitney Houston",
+  "have": "p-whitney-houston",
+  "why": [
+   [
+    "album",
+    1992,
+    "The Bodyguard",
+    "(13,450,000)"
+   ],
+   [
+    "album",
+    1987,
+    "Whitney",
+    "10,000,000"
+   ],
+   [
+    "single",
+    1992,
+    "I Will Always Love You",
+    "11x"
+   ]
+  ],
+  "world": 220.0,
+  "us_albums": 62.0,
+  "us_singles": null
+ },
+ "Taylor Swift": {
+  "page": "Taylor Swift",
+  "have": "p-taylor-swift",
+  "why": [
+   [
+    "album",
+    2008,
+    "Fearless",
+    "(7,286,000)"
+   ],
+   [
+    "album",
+    2014,
+    "1989",
+    "(6,472,000)"
+   ],
+   [
+    "single",
+    2014,
+    "Shake It Off",
+    "10x"
+   ]
+  ],
+  "world": 200.0,
+  "us_albums": 110.0,
+  "us_singles": 137.5
+ },
+ "Beyoncé": {
+  "page": "Beyoncé",
+  "have": "p-beyonc",
+  "why": [
+   [
+    "single",
+    2008,
+    "Halo",
+    "11x"
+   ],
+   [
+    "single",
+    2008,
+    "Single Ladies (Put a Ring on It)",
+    "11x"
+   ]
+  ],
+  "world": 200.0,
+  "us_albums": 37.0,
+  "us_singles": 161.5
+ },
+ "Ed Sheeran": {
+  "page": "Ed Sheeran",
+  "have": "p-ed-sheeran",
+  "why": [
+   [
+    "single",
+    2014,
+    "Thinking Out Loud",
+    "18x"
+   ],
+   [
+    "single",
+    2017,
+    "Shape Of You",
+    "13x"
+   ],
+   [
+    "single",
+    2017,
+    "Perfect",
+    "13x"
+   ]
+  ],
+  "world": 200.0,
+  "us_albums": null,
+  "us_singles": 103.5
+ },
+ "AC/DC": {
+  "page": "AC/DC",
+  "have": null,
+  "why": [
+   [
+    "single",
+    1990,
+    "Thunderstruck",
+    "10x"
+   ]
+  ],
+  "world": 200.0,
+  "us_albums": 84.0,
+  "us_singles": null
+ },
+ "Celine Dion": {
+  "page": "Celine Dion",
+  "have": "p-celine-dion",
+  "why": [
+   [
+    "album",
+    1996,
+    "Falling into You",
+    "(11,887,000)"
+   ],
+   [
+    "album",
+    1997,
+    "Let's Talk About Love",
+    "(10,711,000)"
+   ]
+  ],
+  "world": 200.0,
+  "us_albums": 53.0,
+  "us_singles": null
+ },
+ "Drake": {
+  "page": "Drake (musician)",
+  "have": "p-drake",
+  "why": [
+   [
+    "album",
+    2011,
+    "Take Care",
+    "(2,338,000)"
+   ],
+   [
+    "album",
+    2016,
+    "Views",
+    "(1,730,000)"
+   ],
+   [
+    "single",
+    2018,
+    "God's Plan",
+    "20x"
+   ],
+   [
+    "single",
+    2018,
+    "Sicko Mode",
+    "16x"
+   ],
+   [
+    "single",
+    2016,
+    "One Dance",
+    "15x"
+   ],
+   [
+    "single",
+    2020,
+    "Life Is Good",
+    "15x"
+   ],
+   [
+    "single",
+    2019,
+    "No Guidance",
+    "11x"
+   ],
+   [
+    "single",
+    2022,
+    "Wait For U",
+    "11x"
+   ],
+   [
+    "single",
+    2016,
+    "Work",
+    "11x"
+   ],
+   [
+    "single",
+    2012,
+    "F**kin' Problems",
+    "10x"
+   ],
+   [
+    "single",
+    2009,
+    "Best I Ever Had",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Nice For What",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "The Motto",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "Headlines",
+    "10x"
+   ],
+   [
+    "single",
+    2017,
+    "Passionfruit",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Nonstop",
+    "10x"
+   ],
+   [
+    "single",
+    2013,
+    "Hold On, We're Going Home",
+    "10x"
+   ],
+   [
+    "single",
+    2015,
+    "Hotline Bling",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "Marvins Room",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "In My Feelings",
+    "10x"
+   ],
+   [
+    "single",
+    2013,
+    "Love Me",
+    "10x"
+   ],
+   [
+    "single",
+    2019,
+    "Going Bad",
+    "10x"
+   ]
+  ],
+  "world": 170.0,
+  "us_albums": 47.5,
+  "us_singles": 350.0
+ },
+ "Coldplay": {
+  "page": "Coldplay",
+  "have": "b-coldplay",
+  "why": [
+   [
+    "single",
+    2017,
+    "Something Just Like This",
+    "13x"
+   ]
+  ],
+  "world": 170.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Garth Brooks": {
+  "page": "Garth Brooks",
+  "have": "p-garth-brooks",
+  "why": [
+   [
+    "album",
+    1990,
+    "No Fences",
+    "18,000,000"
+   ],
+   [
+    "album",
+    1989,
+    "Garth Brooks",
+    "10,000,000"
+   ],
+   [
+    "album",
+    1993,
+    "In Pieces",
+    "10,000,000"
+   ],
+   [
+    "album",
+    1991,
+    "Ropin' the Wind",
+    "(9,600,000)"
+   ],
+   [
+    "album",
+    1994,
+    "The Hits",
+    "(7,821,000)"
+   ],
+   [
+    "album",
+    1998,
+    "Double Live",
+    "(6,017,000)"
+   ],
+   [
+    "album",
+    1997,
+    "Sevens",
+    "(5,700,000)"
+   ],
+   [
+    "album",
+    1992,
+    "The Chase",
+    "(5,100,000)"
+   ],
+   [
+    "album",
+    2007,
+    "The Ultimate Hits",
+    "5,000,000"
+   ],
+   [
+    "album",
+    2019,
+    "Triple Live",
+    "4,333,333"
+   ]
+  ],
+  "world": 170.0,
+  "us_albums": 200.0,
+  "us_singles": null
+ },
+ "U2": {
+  "page": "U2",
+  "have": "p-larry-mullen-jr",
+  "why": [
+   [
+    "album",
+    1987,
+    "The Joshua Tree",
+    "10,000,000"
+   ]
+  ],
+  "world": 170.0,
+  "us_albums": 52.0,
+  "us_singles": null
+ },
+ "Kanye West": {
+  "page": "Kanye West",
+  "have": "p-kanye-west",
+  "why": [
+   [
+    "single",
+    2007,
+    "Stronger",
+    "14x"
+   ],
+   [
+    "single",
+    2008,
+    "Heartless",
+    "14x"
+   ],
+   [
+    "single",
+    2005,
+    "Gold Digger",
+    "13x"
+   ],
+   [
+    "single",
+    2011,
+    "N****s in Paris",
+    "12x"
+   ]
+  ],
+  "world": 160.0,
+  "us_albums": 29.5,
+  "us_singles": 234.0
+ },
+ "Katy Perry": {
+  "page": "Katy Perry",
+  "have": "p-katy-perry",
+  "why": [
+   [
+    "album",
+    2010,
+    "Teenage Dream",
+    "(3,100,000)"
+   ],
+   [
+    "single",
+    2013,
+    "Roar",
+    "15x"
+   ],
+   [
+    "single",
+    2010,
+    "Firework",
+    "12x"
+   ],
+   [
+    "single",
+    2013,
+    "Dark Horse",
+    "11x"
+   ],
+   [
+    "single",
+    2010,
+    "Teenage Dream",
+    "10x"
+   ],
+   [
+    "single",
+    2010,
+    "California Gurls",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "E.T.",
+    "10x"
+   ]
+  ],
+  "world": 151.0,
+  "us_albums": null,
+  "us_singles": 121.5
+ },
+ "Justin Bieber": {
+  "page": "Justin Bieber",
+  "have": "p-justin-bieber",
+  "why": [
+   [
+    "single",
+    2017,
+    "Despacito",
+    "13x"
+   ],
+   [
+    "single",
+    2010,
+    "Baby",
+    "12x"
+   ],
+   [
+    "single",
+    2015,
+    "Sorry",
+    "11x"
+   ],
+   [
+    "single",
+    2021,
+    "Stay",
+    "11x"
+   ],
+   [
+    "single",
+    2017,
+    "I'm the One",
+    "10x"
+   ]
+  ],
+  "world": 150.0,
+  "us_albums": 24.0,
+  "us_singles": 128.5
+ },
+ "Bruno Mars": {
+  "page": "Bruno Mars",
+  "have": "p-bruno-mars",
+  "why": [
+   [
+    "single",
+    2010,
+    "Just the Way You Are",
+    "21x"
+   ],
+   [
+    "single",
+    2010,
+    "Grenade",
+    "16x"
+   ],
+   [
+    "single",
+    2013,
+    "When I Was Your Man",
+    "11x"
+   ],
+   [
+    "single",
+    2014,
+    "Uptown Funk",
+    "11x"
+   ],
+   [
+    "single",
+    2017,
+    "That's What I Like",
+    "10x"
+   ],
+   [
+    "single",
+    2012,
+    "Locked Out Of Heaven",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "The Lazy Song",
+    "10x"
+   ]
+  ],
+  "world": 150.0,
+  "us_albums": null,
+  "us_singles": 120.5
+ },
+ "Britney Spears": {
+  "page": "Britney Spears",
+  "have": "p-britney-spears",
+  "why": [
+   [
+    "album",
+    1999,
+    "...Baby One More Time",
+    "(12,300,000)"
+   ],
+   [
+    "album",
+    2000,
+    "Oops!... I Did It Again",
+    "(10,411,000)"
+   ]
+  ],
+  "world": 150.0,
+  "us_albums": 38.5,
+  "us_singles": null
+ },
+ "Metallica": {
+  "page": "Metallica",
+  "have": "b-metallica",
+  "why": [
+   [
+    "album",
+    1991,
+    "Metallica",
+    "(17,810,000)"
+   ]
+  ],
+  "world": 150.0,
+  "us_albums": 71.0,
+  "us_singles": null
+ },
+ "Bruce Springsteen": {
+  "page": "Bruce Springsteen",
+  "have": "p-bruce-springsteen",
+  "why": [
+   [
+    "album",
+    1986,
+    "Live/1975–85",
+    "4,333,333"
+   ]
+  ],
+  "world": 150.0,
+  "us_albums": 71.0,
+  "us_singles": null
+ },
+ "Phil Collins": {
+  "page": "Phil Collins",
+  "have": "p-phil-collins",
+  "why": [],
+  "world": 150.0,
+  "us_albums": 33.5,
+  "us_singles": null
+ },
+ "Chris Brown": {
+  "page": "Chris Brown",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2019,
+    "No Guidance",
+    "11x"
+   ],
+   [
+    "single",
+    2011,
+    "Look at Me Now",
+    "10x"
+   ]
+  ],
+  "world": 140.0,
+  "us_albums": null,
+  "us_singles": 141.5
+ },
+ "Jay-Z": {
+  "page": "Jay-Z",
+  "have": "p-jay-z",
+  "why": [
+   [
+    "single",
+    2011,
+    "N****s in Paris",
+    "12x"
+   ],
+   [
+    "single",
+    2009,
+    "Empire State of Mind",
+    "10x"
+   ],
+   [
+    "single",
+    2007,
+    "Umbrella",
+    "10x"
+   ]
+  ],
+  "world": 125.0,
+  "us_albums": 33.5,
+  "us_singles": null
+ },
+ "Lady Gaga": {
+  "page": "Lady Gaga",
+  "have": "p-lady-gaga",
+  "why": [
+   [
+    "single",
+    2009,
+    "Bad Romance",
+    "11x"
+   ],
+   [
+    "single",
+    2008,
+    "Just Dance",
+    "11x"
+   ],
+   [
+    "single",
+    2008,
+    "Poker Face",
+    "10x"
+   ]
+  ],
+  "world": 124.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lil Wayne": {
+  "page": "Lil Wayne",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Look at Me Now",
+    "10x"
+   ],
+   [
+    "single",
+    2017,
+    "I'm the One",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "The Motto",
+    "10x"
+   ],
+   [
+    "single",
+    2009,
+    "Down",
+    "?"
+   ],
+   [
+    "single",
+    2008,
+    "Lollipop",
+    "10x"
+   ],
+   [
+    "single",
+    2013,
+    "Love Me",
+    "10x"
+   ]
+  ],
+  "world": 120.0,
+  "us_albums": 25.0,
+  "us_singles": 95.0
+ },
+ "Maroon 5": {
+  "page": "Maroon 5",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Sugar",
+    "11x"
+   ],
+   [
+    "single",
+    2011,
+    "Moves Like Jagger",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Girls Like You",
+    "10x"
+   ]
+  ],
+  "world": 120.0,
+  "us_albums": null,
+  "us_singles": 87.5
+ },
+ "Adele": {
+  "page": "Adele",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2011,
+    "21",
+    "(12,100,000)"
+   ],
+   [
+    "album",
+    2015,
+    "25",
+    "(9,600,000)"
+   ]
+  ],
+  "world": 120.0,
+  "us_albums": 28.0,
+  "us_singles": null
+ },
+ "Red Hot Chili Peppers": {
+  "page": "Red Hot Chili Peppers",
+  "have": null,
+  "why": [],
+  "world": 120.0,
+  "us_albums": 27.5,
+  "us_singles": null
+ },
+ "Bon Jovi": {
+  "page": "Bon Jovi",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1986,
+    "Slippery When Wet",
+    "15,000,000"
+   ],
+   [
+    "single",
+    1986,
+    "Livin' On a Prayer",
+    "10x"
+   ]
+  ],
+  "world": 120.0,
+  "us_albums": 41.0,
+  "us_singles": null
+ },
+ "Nicki Minaj": {
+  "page": "Nicki Minaj",
+  "have": "p-nicki-minaj",
+  "why": [
+   [
+    "single",
+    2011,
+    "Super Bass",
+    "12x"
+   ],
+   [
+    "single",
+    2014,
+    "Bang Bang",
+    "10x"
+   ],
+   [
+    "single",
+    2012,
+    "Starships",
+    "10x"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Linkin Park": {
+  "page": "Linkin Park",
+  "have": "p-mike-shinoda",
+  "why": [
+   [
+    "album",
+    2000,
+    "Hybrid Theory",
+    "(11,956,000)"
+   ],
+   [
+    "album",
+    2003,
+    "Meteora",
+    "(6,234,000)"
+   ],
+   [
+    "single",
+    2001,
+    "In The End",
+    "10x"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 30.5,
+  "us_singles": null
+ },
+ "George Strait": {
+  "page": "George Strait",
+  "have": "p-george-strait",
+  "why": [],
+  "world": 100.0,
+  "us_albums": 69.5,
+  "us_singles": null
+ },
+ "Pink": {
+  "page": "Pink (singer)",
+  "have": null,
+  "why": [],
+  "world": 100.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Guns N' Roses": {
+  "page": "Guns N' Roses",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1987,
+    "Appetite for Destruction",
+    "18,000,000"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 44.5,
+  "us_singles": null
+ },
+ "Shania Twain": {
+  "page": "Shania Twain",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1997,
+    "Come On Over",
+    "(17,720,000)"
+   ],
+   [
+    "album",
+    1995,
+    "The Woman in Me",
+    "(8,894,000)"
+   ],
+   [
+    "album",
+    2002,
+    "Up!",
+    "(5,409,000)"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 48.0,
+  "us_singles": null
+ },
+ "B'z": {
+  "page": "B'z",
+  "have": null,
+  "why": [],
+  "world": 100.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Backstreet Boys": {
+  "page": "Backstreet Boys",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1999,
+    "Millennium",
+    "(13,890,000)"
+   ],
+   [
+    "album",
+    1997,
+    "Backstreet Boys",
+    "(11,920,000)"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 37.0,
+  "us_singles": null
+ },
+ "Eric Clapton": {
+  "page": "Eric Clapton",
+  "have": "p-eric-clapton",
+  "why": [
+   [
+    "album",
+    1992,
+    "Unplugged",
+    "(7,617,000)"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 40.0,
+  "us_singles": null
+ },
+ "Janet Jackson": {
+  "page": "Janet Jackson",
+  "have": "p-janet-jackson",
+  "why": [],
+  "world": 100.0,
+  "us_albums": 26.0,
+  "us_singles": null
+ },
+ "Santana": {
+  "page": "Santana (band)",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1999,
+    "Supernatural",
+    "(13,110,000)"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 43.5,
+  "us_singles": null
+ },
+ "George Michael": {
+  "page": "George Michael",
+  "have": "p-george-michael",
+  "why": [
+   [
+    "album",
+    1987,
+    "Faith",
+    "10,000,000"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Def Leppard": {
+  "page": "Def Leppard",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1987,
+    "Hysteria",
+    "12,000,000"
+   ]
+  ],
+  "world": 100.0,
+  "us_albums": 35.5,
+  "us_singles": null
+ },
+ "Gloria Estefan": {
+  "page": "Gloria Estefan",
+  "have": null,
+  "why": [],
+  "world": 100.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Mötley Crüe": {
+  "page": "Mötley Crüe",
+  "have": null,
+  "why": [],
+  "world": 100.0,
+  "us_albums": 25.0,
+  "us_singles": null
+ },
+ "Shakira": {
+  "page": "Shakira",
+  "have": "p-shakira",
+  "why": [],
+  "world": 95.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Ariana Grande": {
+  "page": "Ariana Grande",
+  "have": "p-ariana-grande",
+  "why": [
+   [
+    "single",
+    2019,
+    "7 Rings",
+    "10x"
+   ],
+   [
+    "single",
+    2014,
+    "Bang Bang",
+    "10x"
+   ]
+  ],
+  "world": 90.0,
+  "us_albums": null,
+  "us_singles": 141.0
+ },
+ "Alicia Keys": {
+  "page": "Alicia Keys",
+  "have": "p-alicia-keys",
+  "why": [
+   [
+    "single",
+    2007,
+    "No One",
+    "11x"
+   ],
+   [
+    "single",
+    2009,
+    "Empire State of Mind",
+    "10x"
+   ]
+  ],
+  "world": 90.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Tim McGraw": {
+  "page": "Tim McGraw",
+  "have": "p-tim-mcgraw",
+  "why": [],
+  "world": 90.0,
+  "us_albums": 40.0,
+  "us_singles": null
+ },
+ "Lionel Richie": {
+  "page": "Lionel Richie",
+  "have": "p-lionel-richie",
+  "why": [],
+  "world": 90.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Andrea Bocelli": {
+  "page": "Andrea Bocelli",
+  "have": "p-andrea-bocelli",
+  "why": [],
+  "world": 90.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Justin Timberlake": {
+  "page": "Justin Timberlake",
+  "have": "p-justin-timberlake",
+  "why": [
+   [
+    "single",
+    2006,
+    "SexyBack",
+    "10x"
+   ]
+  ],
+  "world": 88.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Pearl Jam": {
+  "page": "Pearl Jam",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1991,
+    "Ten",
+    "(10,790,000)"
+   ]
+  ],
+  "world": 85.0,
+  "us_albums": 31.5,
+  "us_singles": null
+ },
+ "R.E.M.": {
+  "page": "R.E.M.",
+  "have": null,
+  "why": [],
+  "world": 85.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kelly Clarkson": {
+  "page": "Kelly Clarkson",
+  "have": null,
+  "why": [],
+  "world": 82.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Post Malone": {
+  "page": "Post Malone",
+  "have": "p-post-malone",
+  "why": [
+   [
+    "single",
+    2018,
+    "Sunflower",
+    "20x"
+   ],
+   [
+    "single",
+    2017,
+    "Congratulations",
+    "14x"
+   ],
+   [
+    "single",
+    2015,
+    "White Iverson",
+    "10x"
+   ],
+   [
+    "single",
+    2017,
+    "Rockstar",
+    "10x"
+   ],
+   [
+    "single",
+    2017,
+    "I Fall Apart",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Psycho",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Better Now",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Wow",
+    "10x"
+   ],
+   [
+    "single",
+    2019,
+    "Circles",
+    "10x"
+   ]
+  ],
+  "world": 80.0,
+  "us_albums": null,
+  "us_singles": 145.0
+ },
+ "Flo Rida": {
+  "page": "Flo Rida",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2007,
+    "Low",
+    "10x"
+   ]
+  ],
+  "world": 80.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Usher": {
+  "page": "Usher (singer)",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2004,
+    "Confessions",
+    "(10,300,000)"
+   ],
+   [
+    "single",
+    2004,
+    "Yeah!",
+    "13x"
+   ]
+  ],
+  "world": 80.0,
+  "us_albums": 33.0,
+  "us_singles": null
+ },
+ "The Black Eyed Peas": {
+  "page": "The Black Eyed Peas",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2009,
+    "I Gotta Feeling",
+    "15x"
+   ],
+   [
+    "single",
+    2009,
+    "Boom Boom Pow",
+    "10x"
+   ]
+  ],
+  "world": 80.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Ayumi Hamasaki": {
+  "page": "Ayumi Hamasaki",
+  "have": null,
+  "why": [],
+  "world": 80.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Weeknd": {
+  "page": "The Weeknd",
+  "have": "p-the-weeknd",
+  "why": [
+   [
+    "single",
+    2016,
+    "Starboy",
+    "15x"
+   ],
+   [
+    "single",
+    2016,
+    "Low Life",
+    "13x"
+   ],
+   [
+    "single",
+    2015,
+    "The Hills",
+    "11x"
+   ],
+   [
+    "single",
+    2015,
+    "Can't Feel My Face",
+    "10x"
+   ],
+   [
+    "single",
+    2014,
+    "Earned It",
+    "10x"
+   ],
+   [
+    "single",
+    2019,
+    "Blinding Lights",
+    "10x"
+   ],
+   [
+    "single",
+    2016,
+    "Die for You",
+    "10x"
+   ],
+   [
+    "single",
+    2020,
+    "Save Your Tears",
+    "10x"
+   ],
+   [
+    "single",
+    2014,
+    "Or Nah (Remix)",
+    "10x"
+   ]
+  ],
+  "world": 75.0,
+  "us_albums": null,
+  "us_singles": 132.0
+ },
+ "Imagine Dragons": {
+  "page": "Imagine Dragons",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "Radioactive",
+    "17x"
+   ],
+   [
+    "single",
+    2017,
+    "Believer",
+    "14x"
+   ],
+   [
+    "single",
+    2017,
+    "Thunder",
+    "13x"
+   ],
+   [
+    "single",
+    2013,
+    "Demons",
+    "12x"
+   ]
+  ],
+  "world": 75.0,
+  "us_albums": null,
+  "us_singles": 111.5
+ },
+ "Luke Bryan": {
+  "page": "Luke Bryan",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Play It Again",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "Country Girl (Shake It for Me)",
+    "10x"
+   ]
+  ],
+  "world": 75.0,
+  "us_albums": null,
+  "us_singles": 102.0
+ },
+ "Tupac Shakur": {
+  "page": "Tupac Shakur",
+  "have": "p-tupac-shakur",
+  "why": [],
+  "world": 75.0,
+  "us_albums": 36.5,
+  "us_singles": null
+ },
+ "Nirvana": {
+  "page": "Nirvana (band)",
+  "have": "b-nirvana",
+  "why": [
+   [
+    "album",
+    1991,
+    "Nevermind",
+    "(11,640,000)"
+   ],
+   [
+    "single",
+    1991,
+    "Smells Like Teen Spirit",
+    "10x"
+   ]
+  ],
+  "world": 75.0,
+  "us_albums": 28.0,
+  "us_singles": null
+ },
+ "Oasis": {
+  "page": "Oasis (band)",
+  "have": "b-oasis",
+  "why": [],
+  "world": 75.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Green Day": {
+  "page": "Green Day",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1994,
+    "Dookie",
+    "(10,005,000)"
+   ]
+  ],
+  "world": 75.0,
+  "us_albums": 34.0,
+  "us_singles": null
+ },
+ "Alabama": {
+  "page": "Alabama (American band)",
+  "have": null,
+  "why": [],
+  "world": 75.0,
+  "us_albums": 49.0,
+  "us_singles": null
+ },
+ "R. Kelly": {
+  "page": "R. Kelly",
+  "have": null,
+  "why": [],
+  "world": 75.0,
+  "us_albums": 32.0,
+  "us_singles": null
+ },
+ "Robbie Williams": {
+  "page": "Robbie Williams",
+  "have": null,
+  "why": [],
+  "world": 75.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kenny G": {
+  "page": "Kenny G",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1992,
+    "Breathless",
+    "12,000,000"
+   ]
+  ],
+  "world": 75.0,
+  "us_albums": 48.0,
+  "us_singles": null
+ },
+ "Enya": {
+  "page": "Enya",
+  "have": null,
+  "why": [],
+  "world": 75.0,
+  "us_albums": 26.5,
+  "us_singles": null
+ },
+ "Bryan Adams": {
+  "page": "Bryan Adams",
+  "have": null,
+  "why": [],
+  "world": 75.0,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Alan Jackson": {
+  "page": "Alan Jackson",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 44.5,
+  "us_singles": null
+ },
+ "Reba McEntire": {
+  "page": "Reba McEntire",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 41.0,
+  "us_singles": null
+ },
+ "Kenny Chesney": {
+  "page": "Kenny Chesney",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 35.0,
+  "us_singles": null
+ },
+ "The Chicks": {
+  "page": "The Chicks",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1998,
+    "Wide Open Spaces",
+    "(10,121,000)"
+   ],
+   [
+    "album",
+    1999,
+    "Fly",
+    "(8,396,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": 33.0,
+  "us_singles": null
+ },
+ "Mannheim Steamroller": {
+  "page": "Mannheim Steamroller",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 28.0,
+  "us_singles": null
+ },
+ "Michael Bolton": {
+  "page": "Michael Bolton",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 28.0,
+  "us_singles": null
+ },
+ "NSYNC": {
+  "page": "NSYNC",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2000,
+    "No Strings Attached",
+    "(12,680,000)"
+   ],
+   [
+    "album",
+    1998,
+    "*NSYNC",
+    "(10,300,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": 28.0,
+  "us_singles": null
+ },
+ "Brooks & Dunn": {
+  "page": "Brooks & Dunn",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 27.5,
+  "us_singles": null
+ },
+ "Boyz II Men": {
+  "page": "Boyz II Men",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1994,
+    "II",
+    "(9,890,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": 27.0,
+  "us_singles": null
+ },
+ "Luther Vandross": {
+  "page": "Luther Vandross",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 27.0,
+  "us_singles": null
+ },
+ "Outkast": {
+  "page": "Outkast",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2003,
+    "Speakerboxxx/The Love Below",
+    "(5,702,000)"
+   ],
+   [
+    "single",
+    2003,
+    "Hey Ya!",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": 26.0,
+  "us_singles": null
+ },
+ "Faith Hill": {
+  "page": "Faith Hill",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 25.5,
+  "us_singles": null
+ },
+ "Creed": {
+  "page": "Creed (band)",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1999,
+    "Human Clay",
+    "(11,700,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": 25.0,
+  "us_singles": null
+ },
+ "Toby Keith": {
+  "page": "Toby Keith",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": 25.0,
+  "us_singles": null
+ },
+ "Nickelback": {
+  "page": "Nickelback",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2005,
+    "All the Right Reasons",
+    "(7,960,000)"
+   ],
+   [
+    "single",
+    2006,
+    "Rockstar",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": 24.0,
+  "us_singles": null
+ },
+ "Morgan Wallen": {
+  "page": "Morgan Wallen",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Whiskey Glasses",
+    "13x"
+   ],
+   [
+    "single",
+    2022,
+    "Wasted On You",
+    "12x"
+   ],
+   [
+    "single",
+    2023,
+    "Last Night",
+    "12x"
+   ],
+   [
+    "single",
+    2019,
+    "Heartless",
+    "10x"
+   ],
+   [
+    "single",
+    2019,
+    "Chasin' You",
+    "10x"
+   ],
+   [
+    "single",
+    2022,
+    "You Proof",
+    "?"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 216.0
+ },
+ "Future": {
+  "page": "Future (rapper)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2020,
+    "Life Is Good",
+    "15x"
+   ],
+   [
+    "single",
+    2017,
+    "Mask Off",
+    "14x"
+   ],
+   [
+    "single",
+    2016,
+    "Low Life",
+    "13x"
+   ],
+   [
+    "single",
+    2022,
+    "Wait For U",
+    "11x"
+   ],
+   [
+    "single",
+    2013,
+    "Love Me",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 161.5
+ },
+ "Luke Combs": {
+  "page": "Luke Combs",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Beautiful Crazy",
+    "15x"
+   ],
+   [
+    "single",
+    2017,
+    "When It Rains It Pours",
+    "13x"
+   ],
+   [
+    "single",
+    2016,
+    "Hurricane",
+    "12x"
+   ],
+   [
+    "single",
+    2019,
+    "She Got the Best of Me",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 147.5
+ },
+ "Travis Scott": {
+  "page": "Travis Scott",
+  "have": "p-travis-scott",
+  "why": [
+   [
+    "single",
+    2016,
+    "Goosebumps",
+    "17x"
+   ],
+   [
+    "single",
+    2018,
+    "Sicko Mode",
+    "16x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 141.0
+ },
+ "SZA": {
+  "page": "SZA",
+  "have": "p-sza",
+  "why": [
+   [
+    "single",
+    2023,
+    "Snooze",
+    "11x"
+   ],
+   [
+    "single",
+    2023,
+    "Kill Bill",
+    "10x"
+   ],
+   [
+    "single",
+    2020,
+    "Good Days",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 121.5
+ },
+ "YoungBoy Never Broke Again": {
+  "page": "YoungBoy Never Broke Again",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 109.0
+ },
+ "Rod Wave": {
+  "page": "Rod Wave",
+  "have": null,
+  "why": [],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 105.5
+ },
+ "J. Cole": {
+  "page": "J. Cole",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "No Role Modelz",
+    "14x"
+   ],
+   [
+    "single",
+    2019,
+    "Middle Child",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 96.5
+ },
+ "Lil Baby": {
+  "page": "Lil Baby",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Drip Too Hard",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 91.0
+ },
+ "Lil Uzi Vert": {
+  "page": "Lil Uzi Vert",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "XO Tour Llif3",
+    "14x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 85.0
+ },
+ "Chris Stapleton": {
+  "page": "Chris Stapleton",
+  "have": "p-chris-stapleton",
+  "why": [
+   [
+    "single",
+    2015,
+    "Tennessee Whiskey",
+    "20x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 84.5
+ },
+ "Juice Wrld": {
+  "page": "Juice Wrld",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Lucid Dreams",
+    "15x"
+   ],
+   [
+    "single",
+    2018,
+    "All Girls Are the Same",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": 84.0
+ },
+ "Alanis Morissette": {
+  "page": "Alanis Morissette",
+  "have": "p-alanis-morissette",
+  "why": [
+   [
+    "album",
+    1995,
+    "Jagged Little Pill",
+    "(15,550,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Hootie & the Blowfish": {
+  "page": "Hootie & the Blowfish",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1994,
+    "Cracked Rear View",
+    "(14,580,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Norah Jones": {
+  "page": "Norah Jones",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2002,
+    "Come Away with Me",
+    "(11,100,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kid Rock": {
+  "page": "Kid Rock",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1998,
+    "Devil Without a Cause",
+    "(10,610,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Beastie Boys": {
+  "page": "Beastie Boys",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1986,
+    "Licensed to Ill",
+    "10,000,000"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "MC Hammer": {
+  "page": "MC Hammer",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1990,
+    "Please Hammer Don't Hurt 'Em",
+    "10,000,000"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "No Doubt": {
+  "page": "No Doubt",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1995,
+    "Tragic Kingdom",
+    "(9,520,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Matchbox Twenty": {
+  "page": "Matchbox Twenty",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1996,
+    "Yourself or Someone Like You",
+    "(9,358,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "TLC": {
+  "page": "TLC (group)",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1994,
+    "CrazySexyCool",
+    "(8,970,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jewel": {
+  "page": "Jewel (singer)",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1995,
+    "Pieces of You",
+    "(8,800,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Nelly": {
+  "page": "Nelly",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2000,
+    "Country Grammar",
+    "(8,581,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lauryn Hill": {
+  "page": "Lauryn Hill",
+  "have": "p-lauryn-hill",
+  "why": [
+   [
+    "album",
+    1998,
+    "The Miseducation of Lauryn Hill",
+    "(8,078,477)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Evanescence": {
+  "page": "Evanescence",
+  "have": null,
+  "why": [
+   [
+    "album",
+    2003,
+    "Fallen",
+    "(8,000,000)"
+   ],
+   [
+    "single",
+    2003,
+    "Bring Me to Life",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Sublime": {
+  "page": "Sublime (band)",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1996,
+    "Sublime",
+    "(7,000,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Notorious B.I.G.": {
+  "page": "The Notorious B.I.G.",
+  "have": "p-the-notorious-b-i-g",
+  "why": [
+   [
+    "album",
+    1997,
+    "Life After Death",
+    "(6,480,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Smashing Pumpkins": {
+  "page": "The Smashing Pumpkins",
+  "have": null,
+  "why": [
+   [
+    "album",
+    1995,
+    "Mellon Collie and the Infinite Sadness",
+    "(4,900,000)"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Mark Ronson": {
+  "page": "Mark Ronson",
+  "have": "p-mark-ronson",
+  "why": [
+   [
+    "single",
+    2014,
+    "Uptown Funk",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "LMFAO": {
+  "page": "LMFAO",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Party Rock Anthem",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Gotye": {
+  "page": "Gotye",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Somebody That I Used to Know",
+    "17x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kimbra": {
+  "page": "Kimbra",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Somebody That I Used to Know",
+    "17x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Florida Georgia Line": {
+  "page": "Florida Georgia Line",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "Cruise",
+    "14x"
+   ],
+   [
+    "single",
+    2017,
+    "Meant to Be",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Carly Rae Jepsen": {
+  "page": "Carly Rae Jepsen",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Call Me Maybe",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Colby O'Donis": {
+  "page": "Colby O'Donis",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2008,
+    "Just Dance",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "T-Pain": {
+  "page": "T-Pain",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2007,
+    "Low",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Pharrell Williams": {
+  "page": "Pharrell Williams",
+  "have": "p-pharrell-williams",
+  "why": [
+   [
+    "single",
+    2013,
+    "Happy",
+    "11x"
+   ],
+   [
+    "single",
+    2013,
+    "Blurred Lines",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jason Mraz": {
+  "page": "Jason Mraz",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2008,
+    "I'm Yours",
+    "15x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Janelle Monáe": {
+  "page": "Janelle Monáe",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "We Are Young",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kesha": {
+  "page": "Kesha",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Timber",
+    "13x"
+   ],
+   [
+    "single",
+    2009,
+    "Tik Tok",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lady A": {
+  "page": "Lady A",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2009,
+    "Need You Now",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Christina Aguilera": {
+  "page": "Christina Aguilera",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Say Something",
+    "10x"
+   ],
+   [
+    "single",
+    2011,
+    "Moves Like Jagger",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Robin Thicke": {
+  "page": "Robin Thicke",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Blurred Lines",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "T.I.": {
+  "page": "T.I.",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Blurred Lines",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Train": {
+  "page": "Train (band)",
+  "have": "b-train",
+  "why": [
+   [
+    "single",
+    2009,
+    "Hey, Soul Sister",
+    "13x"
+   ],
+   [
+    "single",
+    2001,
+    "Drops of Jupiter (Tell Me)",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Miley Cyrus": {
+  "page": "Miley Cyrus",
+  "have": "p-miley-cyrus",
+  "why": [
+   [
+    "single",
+    2009,
+    "Party in the U.S.A.",
+    "17x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Juicy J": {
+  "page": "Juicy J",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Dark Horse",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Macklemore & Ryan Lewis": {
+  "page": "Macklemore & Ryan Lewis",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Can't Hold Us",
+    "10x"
+   ],
+   [
+    "single",
+    2012,
+    "Thrift Shop",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Wanz": {
+  "page": "Wanz",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "Thrift Shop",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Awolnation": {
+  "page": "Awolnation",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "Sail",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "John Legend": {
+  "page": "John Legend",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "All of Me",
+    "14x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "OneRepublic": {
+  "page": "OneRepublic",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Counting Stars",
+    "18x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Swae Lee": {
+  "page": "Swae Lee",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Sunflower",
+    "20x"
+   ],
+   [
+    "single",
+    2017,
+    "Unforgettable",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Chainsmokers": {
+  "page": "The Chainsmokers",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Closer",
+    "18x"
+   ],
+   [
+    "single",
+    2017,
+    "Something Just Like This",
+    "13x"
+   ],
+   [
+    "single",
+    2016,
+    "Don't Let Me Down",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Halsey": {
+  "page": "Halsey (singer)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Closer",
+    "18x"
+   ],
+   [
+    "single",
+    2018,
+    "Without Me",
+    "14x"
+   ],
+   [
+    "single",
+    2018,
+    "Bad at Love",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lil Nas X": {
+  "page": "Lil Nas X",
+  "have": "p-lil-nas-x",
+  "why": [
+   [
+    "single",
+    2018,
+    "Old Town Road",
+    "17x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Billy Ray Cyrus": {
+  "page": "Billy Ray Cyrus",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Old Town Road",
+    "17x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kendrick Lamar": {
+  "page": "Kendrick Lamar",
+  "have": "p-kendrick-lamar",
+  "why": [
+   [
+    "single",
+    2016,
+    "Goosebumps",
+    "17x"
+   ],
+   [
+    "single",
+    2012,
+    "F**kin' Problems",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Neighbourhood": {
+  "page": "The Neighbourhood",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "Sweater Weather",
+    "16x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Wiz Khalifa": {
+  "page": "Wiz Khalifa",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "See You Again",
+    "16x"
+   ],
+   [
+    "single",
+    2014,
+    "Or Nah (Remix)",
+    "10x"
+   ],
+   [
+    "single",
+    2010,
+    "Black and Yellow",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Charlie Puth": {
+  "page": "Charlie Puth",
+  "have": "p-charlie-puth",
+  "why": [
+   [
+    "single",
+    2015,
+    "See You Again",
+    "16x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Zach Bryan": {
+  "page": "Zach Bryan",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2022,
+    "Something in the Orange",
+    "16x"
+   ],
+   [
+    "single",
+    2023,
+    "I Remember Everything",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Bryson Tiller": {
+  "page": "Bryson Tiller",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Don't",
+    "15x"
+   ],
+   [
+    "single",
+    2015,
+    "Exchange",
+    "13x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Wizkid": {
+  "page": "Wizkid",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "One Dance",
+    "15x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kyla": {
+  "page": "Kyla (British singer)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "One Dance",
+    "15x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Hozier": {
+  "page": "Hozier",
+  "have": "p-hozier",
+  "why": [
+   [
+    "single",
+    2013,
+    "Take Me to Church",
+    "15x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lorde": {
+  "page": "Lorde",
+  "have": "p-lorde",
+  "why": [
+   [
+    "single",
+    2013,
+    "Royals",
+    "15x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Daft Punk": {
+  "page": "Daft Punk",
+  "have": "b-daft-punk",
+  "why": [
+   [
+    "single",
+    2016,
+    "Starboy",
+    "15x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Foster The People": {
+  "page": "Foster The People",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "Pumped Up Kicks",
+    "14x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Quavo": {
+  "page": "Quavo",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Congratulations",
+    "14x"
+   ],
+   [
+    "single",
+    2017,
+    "I'm the One",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Walk the Moon": {
+  "page": "Walk the Moon",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Shut Up and Dance",
+    "?"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Cardi B": {
+  "page": "Cardi B",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Bodak Yellow",
+    "13x"
+   ],
+   [
+    "single",
+    2018,
+    "I Like It",
+    "11x"
+   ],
+   [
+    "single",
+    2020,
+    "WAP",
+    "?"
+   ],
+   [
+    "single",
+    2018,
+    "Girls Like You",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Christina Perri": {
+  "page": "Christina Perri",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "A Thousand Years",
+    "13x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jamie Foxx": {
+  "page": "Jamie Foxx",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2005,
+    "Gold Digger",
+    "13x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Luis Fonsi": {
+  "page": "Luis Fonsi",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Despacito",
+    "13x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Daddy Yankee": {
+  "page": "Daddy Yankee",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Despacito",
+    "13x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Pitbull": {
+  "page": "Pitbull (rapper)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Timber",
+    "13x"
+   ],
+   [
+    "single",
+    2011,
+    "Give Me Everything",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Twenty One Pilots": {
+  "page": "Twenty One Pilots",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Stressed Out",
+    "13x"
+   ],
+   [
+    "single",
+    2016,
+    "Heathens",
+    "11x"
+   ],
+   [
+    "single",
+    2016,
+    "Ride",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lil Jon": {
+  "page": "Lil Jon",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2004,
+    "Yeah!",
+    "13x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Ludacris": {
+  "page": "Ludacris",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2004,
+    "Yeah!",
+    "13x"
+   ],
+   [
+    "single",
+    2010,
+    "Baby",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jason Aldean": {
+  "page": "Jason Aldean",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Dirt Road Anthem",
+    "12x"
+   ],
+   [
+    "single",
+    2018,
+    "You Make It Easy",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kid Cudi": {
+  "page": "Kid Cudi",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2009,
+    "Pursuit of Happiness (Nightmare)",
+    "12x"
+   ],
+   [
+    "single",
+    2008,
+    "Day 'N' Nite",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lukas Graham": {
+  "page": "Lukas Graham",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "7 Years",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Ne-Yo": {
+  "page": "Ne-Yo",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Give Me Everything",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Afrojack": {
+  "page": "Afrojack",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Give Me Everything",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Nayer": {
+  "page": "Nayer",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Give Me Everything",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Mikky Ekko": {
+  "page": "Mikky Ekko",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "Stay",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Shaboozey": {
+  "page": "Shaboozey",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2024,
+    "A Bar Song (Tipsy)",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Daya": {
+  "page": "Daya (singer)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Don't Let Me Down",
+    "12x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Avicii": {
+  "page": "Avicii",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Wake Me Up",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Bebe Rexha": {
+  "page": "Bebe Rexha",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Meant to Be",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Bad Bunny": {
+  "page": "Bad Bunny",
+  "have": "p-bad-bunny",
+  "why": [
+   [
+    "single",
+    2018,
+    "I Like It",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "J Balvin": {
+  "page": "J Balvin",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "I Like It",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Carrie Underwood": {
+  "page": "Carrie Underwood",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2006,
+    "Before He Cheats",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Darius Rucker": {
+  "page": "Darius Rucker",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Wagon Wheel",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "French Montana": {
+  "page": "French Montana",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Unforgettable",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Tems": {
+  "page": "Tems",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2022,
+    "Wait For U",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Idina Menzel": {
+  "page": "Idina Menzel",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Let It Go",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kane Brown": {
+  "page": "Kane Brown",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Heaven",
+    "11x"
+   ],
+   [
+    "single",
+    2017,
+    "What Ifs",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lord Huron": {
+  "page": "Lord Huron",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "The Night We Met",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Calvin Harris": {
+  "page": "Calvin Harris",
+  "have": "p-calvin-harris",
+  "why": [
+   [
+    "single",
+    2011,
+    "We Found Love",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Sam Hunt": {
+  "page": "Sam Hunt",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Body Like a Back Road",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Shawn Mendes": {
+  "page": "Shawn Mendes",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Stitches",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Sia": {
+  "page": "Sia",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Cheap Thrills",
+    "11x"
+   ],
+   [
+    "single",
+    2014,
+    "Chandelier",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Sean Paul": {
+  "page": "Sean Paul",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Cheap Thrills",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Fray": {
+  "page": "The Fray",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2005,
+    "How to Save a Life",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Kid Laroi": {
+  "page": "The Kid Laroi",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2021,
+    "Stay",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Teddy Swims": {
+  "page": "Teddy Swims",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2023,
+    "Lose Control",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "XXXTentacion": {
+  "page": "XXXTentacion",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "F*ck Love",
+    "11x"
+   ],
+   [
+    "single",
+    2018,
+    "Sad!",
+    "11x"
+   ],
+   [
+    "single",
+    2018,
+    "Moonlight",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Trippie Redd": {
+  "page": "Trippie Redd",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "F*ck Love",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kacey Musgraves": {
+  "page": "Kacey Musgraves",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2023,
+    "I Remember Everything",
+    "11x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "50 Cent": {
+  "page": "50 Cent",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2003,
+    "In Da Club",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "A Boogie wit da Hoodie": {
+  "page": "A Boogie wit da Hoodie",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Drowning",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kodak Black": {
+  "page": "Kodak Black",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Drowning",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "A$AP Rocky": {
+  "page": "A$AP Rocky",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "F**kin' Problems",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "2 Chainz": {
+  "page": "2 Chainz",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2012,
+    "F**kin' Problems",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "A Great Big World": {
+  "page": "A Great Big World",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Say Something",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Akon": {
+  "page": "Akon",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2006,
+    "Smack That",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Benson Boone": {
+  "page": "Benson Boone",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2024,
+    "Beautiful Things",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Billie Eilish": {
+  "page": "Billie Eilish",
+  "have": "p-billie-eilish",
+  "why": [
+   [
+    "single",
+    2019,
+    "Bad Guy",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "Lovely",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Khalid": {
+  "page": "Khalid (American singer)",
+  "have": "p-khalid",
+  "why": [
+   [
+    "single",
+    2018,
+    "Lovely",
+    "10x"
+   ],
+   [
+    "single",
+    2016,
+    "Location",
+    "10x"
+   ],
+   [
+    "single",
+    2017,
+    "Young Dumb & Broke",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "B.o.B": {
+  "page": "B.o.B",
+  "have": "p-b-o-b",
+  "why": [
+   [
+    "single",
+    2010,
+    "Airplanes",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Hayley Williams": {
+  "page": "Hayley Williams",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "Airplanes",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Big Sean": {
+  "page": "Big Sean",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "I Don't F**k with You",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "E-40": {
+  "page": "E-40",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "I Don't F**k with You",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Brett Young": {
+  "page": "Brett Young (singer)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "In Case You Didn't Know",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Camila Cabello": {
+  "page": "Camila Cabello",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Havana",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Young Thug": {
+  "page": "Young Thug",
+  "have": "p-young-thug",
+  "why": [
+   [
+    "single",
+    2017,
+    "Havana",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Megan Thee Stallion": {
+  "page": "Megan Thee Stallion",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2020,
+    "WAP",
+    "?"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Busta Rhymes": {
+  "page": "Busta Rhymes",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Look at Me Now",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Dan + Shay": {
+  "page": "Dan + Shay",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Tequila",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Diplo": {
+  "page": "Diplo",
+  "have": "p-diplo",
+  "why": [
+   [
+    "single",
+    2019,
+    "Heartless",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "DJ Khaled": {
+  "page": "DJ Khaled",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "I'm the One",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Chance the Rapper": {
+  "page": "Chance the Rapper",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "I'm the One",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Majid Jordan": {
+  "page": "Majid Jordan",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Hold On, We're Going Home",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "DRAM": {
+  "page": "DRAM (musician)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Broccoli",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lil Yachty": {
+  "page": "Lil Yachty",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Broccoli",
+    "10x"
+   ],
+   [
+    "single",
+    2016,
+    "iSpy",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Dua Lipa": {
+  "page": "Dua Lipa",
+  "have": "p-dua-lipa",
+  "why": [
+   [
+    "single",
+    2020,
+    "Levitating",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Fall Out Boy": {
+  "page": "Fall Out Boy",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Centuries",
+    "10x"
+   ],
+   [
+    "single",
+    2005,
+    "Sugar, We're Goin Down",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Fetty Wap": {
+  "page": "Fetty Wap",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Trap Queen",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Fun": {
+  "page": "Fun (band)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "We Are Young",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Goo Goo Dolls": {
+  "page": "Goo Goo Dolls",
+  "have": null,
+  "why": [
+   [
+    "single",
+    1998,
+    "Iris",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Glass Animals": {
+  "page": "Glass Animals",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2020,
+    "Heat Waves",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jack Harlow": {
+  "page": "Jack Harlow",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2020,
+    "Whats Poppin",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "James Arthur": {
+  "page": "James Arthur",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Say You Won't Let Go",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jay Sean": {
+  "page": "Jay Sean",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2009,
+    "Down",
+    "?"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Jessie J": {
+  "page": "Jessie J",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Bang Bang",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lauren Alaina": {
+  "page": "Lauren Alaina",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "What Ifs",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Snoop Dogg": {
+  "page": "Snoop Dogg",
+  "have": "p-snoop-dogg",
+  "why": [
+   [
+    "single",
+    2010,
+    "California Gurls",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Kyle": {
+  "page": "Kyle (musician)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "iSpy",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lewis Capaldi": {
+  "page": "Lewis Capaldi",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Someone You Loved",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Gunna": {
+  "page": "Gunna (rapper)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Drip Too Hard",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Static Major": {
+  "page": "Static Major",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2008,
+    "Lollipop",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Lizzo": {
+  "page": "Lizzo",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Truth Hurts",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Ray Dalton": {
+  "page": "Ray Dalton",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2011,
+    "Can't Hold Us",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Magic!": {
+  "page": "Magic!",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Rude",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Major Lazer": {
+  "page": "Major Lazer",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Lean On",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "DJ Snake": {
+  "page": "DJ Snake",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Lean On",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "MØ": {
+  "page": "MØ",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Lean On",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Marshmello": {
+  "page": "Marshmello",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Happier",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Bastille": {
+  "page": "Bastille (band)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Happier",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Meek Mill": {
+  "page": "Meek Mill",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2019,
+    "Going Bad",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Meghan Trainor": {
+  "page": "Meghan Trainor",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "All About That Bass",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Owl City": {
+  "page": "Owl City",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2009,
+    "Fireflies",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Panic! at the Disco": {
+  "page": "Panic! at the Disco",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2006,
+    "I Write Sins Not Tragedies",
+    "10x"
+   ],
+   [
+    "single",
+    2018,
+    "High Hopes",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "21 Savage": {
+  "page": "21 Savage",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2017,
+    "Rockstar",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Ty Dolla Sign": {
+  "page": "Ty Dolla Sign",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Psycho",
+    "10x"
+   ],
+   [
+    "single",
+    2014,
+    "Or Nah (Remix)",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Rachel Platten": {
+  "page": "Rachel Platten",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Fight Song",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Rae Sremmurd": {
+  "page": "Rae Sremmurd",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Black Beatles",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Gucci Mane": {
+  "page": "Gucci Mane",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2016,
+    "Black Beatles",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Roddy Ricch": {
+  "page": "Roddy Ricch",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2019,
+    "The Box",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Sam Smith": {
+  "page": "Sam Smith",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Stay with Me",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "System of a Down": {
+  "page": "System of a Down",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2001,
+    "Chop Suey!",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The All-American Rejects": {
+  "page": "The All-American Rejects",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2008,
+    "Gives You Hell",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Band Perry": {
+  "page": "The Band Perry",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "If I Die Young",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "The Killers": {
+  "page": "The Killers",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2003,
+    "Mr. Brightside",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Thomas Rhett": {
+  "page": "Thomas Rhett",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2015,
+    "Die a Happy Man",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Three Days Grace": {
+  "page": "Three Days Grace",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2003,
+    "I Hate Everything About You",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "DJ Mustard": {
+  "page": "Mustard (music producer)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2014,
+    "Or Nah (Remix)",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Tyga": {
+  "page": "Tyga",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Taste",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Offset": {
+  "page": "Offset (rapper)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2018,
+    "Taste",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Vance Joy": {
+  "page": "Vance Joy",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2013,
+    "Riptide",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Waka Flocka Flame": {
+  "page": "Waka Flocka Flame",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "No Hands",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Roscoe Dash": {
+  "page": "Roscoe Dash",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "No Hands",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Wale": {
+  "page": "Wale (rapper)",
+  "have": null,
+  "why": [
+   [
+    "single",
+    2010,
+    "No Hands",
+    "10x"
+   ]
+  ],
+  "world": null,
+  "us_albums": null,
+  "us_singles": null
+ },
+ "Phoebe Bridgers": {
+  "page": "Phoebe Bridgers",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Florence Welch": {
+  "page": "Florence Welch",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Avril Lavigne": {
+  "page": "Avril Lavigne",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Sinéad O'Connor": {
+  "page": "Sinéad O'Connor",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Niall Horan": {
+  "page": "Niall Horan",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Liam Payne": {
+  "page": "Liam Payne",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Louis Tomlinson": {
+  "page": "Louis Tomlinson",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Gwen Stefani": {
+  "page": "Gwen Stefani",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "will.i.am": {
+  "page": "Will.i.am",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Fergie": {
+  "page": "Fergie (singer)",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Big Boi": {
+  "page": "Big Boi",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "André 3000": {
+  "page": "André 3000",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Macklemore": {
+  "page": "Macklemore",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Rob Thomas": {
+  "page": "Rob Thomas (musician)",
+  "have": "p-rob-thomas",
+  "why": [],
+  "extra": true
+ },
+ "Slash": {
+  "page": "Slash (musician)",
+  "have": "p-slash",
+  "why": [],
+  "extra": true
+ },
+ "Tyler Hubbard": {
+  "page": "Tyler Hubbard",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Nate Ruess": {
+  "page": "Nate Ruess",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Adam Levine": {
+  "page": "Adam Levine",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Brendon Urie": {
+  "page": "Brendon Urie",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Serj Tankian": {
+  "page": "Serj Tankian",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Takeoff": {
+  "page": "Takeoff (rapper)",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Harry Styles": {
+  "page": "Harry Styles",
+  "have": "p-harry-styles",
+  "why": [],
+  "extra": true
+ },
+ "Zayn Malik": {
+  "page": "Zayn Malik",
+  "have": "p-zayn-malik",
+  "why": [],
+  "extra": true
+ },
+ "Mary J. Blige": {
+  "page": "Mary J. Blige",
+  "have": "p-mary-j-blige",
+  "why": [],
+  "extra": true
+ },
+ "Nas": {
+  "page": "Nas",
+  "have": "p-nas",
+  "why": [],
+  "extra": true
+ },
+ "Dr. Dre": {
+  "page": "Dr. Dre",
+  "have": "p-dr-dre",
+  "why": [],
+  "extra": true
+ },
+ "Wyclef Jean": {
+  "page": "Wyclef Jean",
+  "have": "p-wyclef-jean",
+  "why": [],
+  "extra": true
+ },
+ "Miranda Lambert": {
+  "page": "Miranda Lambert",
+  "have": "p-miranda-lambert",
+  "why": [],
+  "extra": true
+ },
+ "Keith Urban": {
+  "page": "Keith Urban",
+  "have": "p-keith-urban",
+  "why": [],
+  "extra": true
+ },
+ "Eric Church": {
+  "page": "Eric Church",
+  "have": "p-eric-church",
+  "why": [],
+  "extra": true
+ },
+ "Sheryl Crow": {
+  "page": "Sheryl Crow",
+  "have": "p-sheryl-crow",
+  "why": [],
+  "extra": true
+ },
+ "Sabrina Carpenter": {
+  "page": "Sabrina Carpenter",
+  "have": "p-sabrina-carpenter",
+  "why": [],
+  "extra": true
+ },
+ "Noah Kahan": {
+  "page": "Noah Kahan",
+  "have": "p-noah-kahan",
+  "why": [],
+  "extra": true
+ },
+ "Steven Tyler": {
+  "page": "Steven Tyler",
+  "have": "p-steven-tyler",
+  "why": [],
+  "extra": true
+ },
+ "Patrick Stump": {
+  "page": "Patrick Stump",
+  "have": null,
+  "why": [],
+  "extra": true
+ },
+ "Skrillex": {
+  "page": "Skrillex",
+  "have": "p-skrillex",
+  "why": [],
+  "extra": true
+ },
+ "Adam Lambert": {
+  "page": "Adam Lambert",
+  "have": "p-adam-lambert",
+  "why": [],
+  "extra": true
+ },
+ "Left Eye": {
+  "page": "Lisa Lopes",
+  "have": null,
+  "why": [],
+  "extra": true
+ }
+}

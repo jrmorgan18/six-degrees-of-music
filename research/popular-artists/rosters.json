@@ -1,0 +1,1755 @@
+{
+ "AC/DC": {
+  "members": [
+   [
+    "Brian Johnson",
+    "vocals"
+   ],
+   [
+    "Angus Young",
+    "guitar"
+   ],
+   [
+    "Malcolm Young",
+    "guitar"
+   ],
+   [
+    "Cliff Williams",
+    "bass"
+   ],
+   [
+    "Phil Rudd",
+    "drums"
+   ],
+   [
+    "Bon Scott",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Brian Johnson"
+  ]
+ },
+ "Coldplay": {
+  "members": [
+   [
+    "Chris Martin",
+    "vocals, piano"
+   ],
+   [
+    "Jonny Buckland",
+    "guitar"
+   ],
+   [
+    "Guy Berryman",
+    "bass"
+   ],
+   [
+    "Will Champion",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Chris Martin"
+  ]
+ },
+ "U2": {
+  "members": [
+   [
+    "Bono",
+    "vocals"
+   ],
+   [
+    "The Edge",
+    "guitar"
+   ],
+   [
+    "Adam Clayton",
+    "bass"
+   ],
+   [
+    "Larry Mullen Jr.",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Bono"
+  ]
+ },
+ "Metallica": {
+  "members": [
+   [
+    "James Hetfield",
+    "vocals, guitar"
+   ],
+   [
+    "Lars Ulrich",
+    "drums"
+   ],
+   [
+    "Kirk Hammett",
+    "guitar"
+   ],
+   [
+    "Robert Trujillo",
+    "bass"
+   ],
+   [
+    "Cliff Burton",
+    "bass"
+   ],
+   [
+    "Jason Newsted",
+    "bass"
+   ],
+   [
+    "Dave Mustaine",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "James Hetfield"
+  ]
+ },
+ "Maroon 5": {
+  "members": [
+   [
+    "Adam Levine",
+    "vocals"
+   ],
+   [
+    "Jesse Carmichael",
+    "keyboards, guitar"
+   ],
+   [
+    "James Valentine",
+    "guitar"
+   ],
+   [
+    "Matt Flynn",
+    "drums"
+   ],
+   [
+    "PJ Morton",
+    "keyboards"
+   ],
+   [
+    "Mickey Madden",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Adam Levine"
+  ]
+ },
+ "Red Hot Chili Peppers": {
+  "members": [
+   [
+    "Anthony Kiedis",
+    "vocals"
+   ],
+   [
+    "Flea",
+    "bass"
+   ],
+   [
+    "Chad Smith",
+    "drums"
+   ],
+   [
+    "John Frusciante",
+    "guitar"
+   ],
+   [
+    "Hillel Slovak",
+    "guitar"
+   ],
+   [
+    "Dave Navarro",
+    "guitar"
+   ],
+   [
+    "Josh Klinghoffer",
+    "guitar"
+   ],
+   [
+    "Jack Irons",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Anthony Kiedis"
+  ]
+ },
+ "Bon Jovi": {
+  "members": [
+   [
+    "Jon Bon Jovi",
+    "vocals"
+   ],
+   [
+    "Richie Sambora",
+    "guitar"
+   ],
+   [
+    "David Bryan",
+    "keyboards"
+   ],
+   [
+    "Tico Torres",
+    "drums"
+   ],
+   [
+    "Hugh McDonald",
+    "bass"
+   ],
+   [
+    "Phil X",
+    "guitar"
+   ],
+   [
+    "Alec John Such",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Jon Bon Jovi"
+  ]
+ },
+ "Linkin Park": {
+  "members": [
+   [
+    "Chester Bennington",
+    "vocals"
+   ],
+   [
+    "Mike Shinoda",
+    "vocals"
+   ],
+   [
+    "Brad Delson",
+    "guitar"
+   ],
+   [
+    "Joe Hahn",
+    "turntables"
+   ],
+   [
+    "Dave Farrell",
+    "bass"
+   ],
+   [
+    "Rob Bourdon",
+    "drums"
+   ],
+   [
+    "Emily Armstrong",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Chester Bennington",
+   "Mike Shinoda"
+  ]
+ },
+ "Guns N' Roses": {
+  "members": [
+   [
+    "Axl Rose",
+    "vocals"
+   ],
+   [
+    "Slash",
+    "guitar"
+   ],
+   [
+    "Duff McKagan",
+    "bass"
+   ],
+   [
+    "Izzy Stradlin",
+    "guitar"
+   ],
+   [
+    "Steven Adler",
+    "drums"
+   ],
+   [
+    "Matt Sorum",
+    "drums"
+   ],
+   [
+    "Dizzy Reed",
+    "keyboards"
+   ]
+  ],
+  "leads": [
+   "Axl Rose"
+  ]
+ },
+ "B'z": {
+  "members": [
+   [
+    "Tak Matsumoto",
+    "guitar"
+   ],
+   [
+    "Koshi Inaba",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Tak Matsumoto",
+   "Koshi Inaba"
+  ]
+ },
+ "Backstreet Boys": {
+  "members": [
+   [
+    "Nick Carter",
+    "vocals"
+   ],
+   [
+    "AJ McLean",
+    "vocals"
+   ],
+   [
+    "Brian Littrell",
+    "vocals"
+   ],
+   [
+    "Howie Dorough",
+    "vocals"
+   ],
+   [
+    "Kevin Richardson",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Nick Carter"
+  ]
+ },
+ "Santana": {
+  "members": [
+   [
+    "Carlos Santana",
+    "guitar"
+   ],
+   [
+    "Gregg Rolie",
+    "keyboards, vocals"
+   ],
+   [
+    "Michael Shrieve",
+    "drums"
+   ],
+   [
+    "Neal Schon",
+    "guitar"
+   ],
+   [
+    "Michael Carabello",
+    "congas"
+   ],
+   [
+    "Cindy Blackman Santana",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Carlos Santana"
+  ]
+ },
+ "Def Leppard": {
+  "members": [
+   [
+    "Joe Elliott",
+    "vocals"
+   ],
+   [
+    "Rick Savage",
+    "bass"
+   ],
+   [
+    "Rick Allen",
+    "drums"
+   ],
+   [
+    "Phil Collen",
+    "guitar"
+   ],
+   [
+    "Vivian Campbell",
+    "guitar"
+   ],
+   [
+    "Steve Clark",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Joe Elliott"
+  ]
+ },
+ "Mötley Crüe": {
+  "members": [
+   [
+    "Vince Neil",
+    "vocals"
+   ],
+   [
+    "Nikki Sixx",
+    "bass"
+   ],
+   [
+    "Tommy Lee",
+    "drums"
+   ],
+   [
+    "Mick Mars",
+    "guitar"
+   ],
+   [
+    "John 5",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Vince Neil"
+  ]
+ },
+ "Pearl Jam": {
+  "members": [
+   [
+    "Eddie Vedder",
+    "vocals"
+   ],
+   [
+    "Stone Gossard",
+    "guitar"
+   ],
+   [
+    "Mike McCready",
+    "guitar"
+   ],
+   [
+    "Jeff Ament",
+    "bass"
+   ],
+   [
+    "Matt Cameron",
+    "drums"
+   ],
+   [
+    "Jack Irons",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Eddie Vedder"
+  ]
+ },
+ "R.E.M.": {
+  "members": [
+   [
+    "Michael Stipe",
+    "vocals"
+   ],
+   [
+    "Peter Buck",
+    "guitar"
+   ],
+   [
+    "Mike Mills",
+    "bass"
+   ],
+   [
+    "Bill Berry",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Michael Stipe"
+  ]
+ },
+ "The Black Eyed Peas": {
+  "members": [
+   [
+    "will.i.am",
+    "vocals, producer"
+   ],
+   [
+    "apl.de.ap",
+    "vocals"
+   ],
+   [
+    "Taboo",
+    "vocals"
+   ],
+   [
+    "Fergie",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "will.i.am"
+  ]
+ },
+ "Imagine Dragons": {
+  "members": [
+   [
+    "Dan Reynolds",
+    "vocals"
+   ],
+   [
+    "Wayne Sermon",
+    "guitar"
+   ],
+   [
+    "Ben McKee",
+    "bass"
+   ],
+   [
+    "Daniel Platzman",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Dan Reynolds"
+  ]
+ },
+ "Oasis": {
+  "members": [
+   [
+    "Liam Gallagher",
+    "vocals"
+   ],
+   [
+    "Noel Gallagher",
+    "guitar, vocals"
+   ],
+   [
+    "Paul “Bonehead” Arthurs",
+    "guitar"
+   ],
+   [
+    "Gem Archer",
+    "guitar"
+   ],
+   [
+    "Andy Bell",
+    "bass"
+   ],
+   [
+    "Alan White",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Liam Gallagher"
+  ]
+ },
+ "Green Day": {
+  "members": [
+   [
+    "Billie Joe Armstrong",
+    "vocals, guitar"
+   ],
+   [
+    "Mike Dirnt",
+    "bass"
+   ],
+   [
+    "Tré Cool",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Billie Joe Armstrong"
+  ]
+ },
+ "Alabama": {
+  "members": [
+   [
+    "Randy Owen",
+    "vocals"
+   ],
+   [
+    "Teddy Gentry",
+    "bass"
+   ],
+   [
+    "Jeff Cook",
+    "guitar"
+   ],
+   [
+    "Mark Herndon",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Randy Owen"
+  ]
+ },
+ "The Chicks": {
+  "members": [
+   [
+    "Natalie Maines",
+    "vocals"
+   ],
+   [
+    "Martie Maguire",
+    "fiddle"
+   ],
+   [
+    "Emily Strayer",
+    "banjo"
+   ]
+  ],
+  "leads": [
+   "Natalie Maines"
+  ]
+ },
+ "Mannheim Steamroller": {
+  "members": [
+   [
+    "Chip Davis",
+    "drums, composer"
+   ],
+   [
+    "Jackson Berkey",
+    "keyboards"
+   ]
+  ],
+  "leads": [
+   "Chip Davis"
+  ]
+ },
+ "NSYNC": {
+  "members": [
+   [
+    "Justin Timberlake",
+    "vocals"
+   ],
+   [
+    "JC Chasez",
+    "vocals"
+   ],
+   [
+    "Joey Fatone",
+    "vocals"
+   ],
+   [
+    "Chris Kirkpatrick",
+    "vocals"
+   ],
+   [
+    "Lance Bass",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Justin Timberlake",
+   "JC Chasez"
+  ]
+ },
+ "Brooks & Dunn": {
+  "members": [
+   [
+    "Ronnie Dunn",
+    "vocals"
+   ],
+   [
+    "Kix Brooks",
+    "vocals, guitar"
+   ]
+  ],
+  "leads": [
+   "Ronnie Dunn",
+   "Kix Brooks"
+  ]
+ },
+ "Boyz II Men": {
+  "members": [
+   [
+    "Wanyá Morris",
+    "vocals"
+   ],
+   [
+    "Nathan Morris",
+    "vocals"
+   ],
+   [
+    "Shawn Stockman",
+    "vocals"
+   ],
+   [
+    "Michael McCary",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Wanyá Morris",
+   "Shawn Stockman"
+  ]
+ },
+ "Outkast": {
+  "members": [
+   [
+    "André 3000",
+    "rap, vocals"
+   ],
+   [
+    "Big Boi",
+    "rap"
+   ]
+  ],
+  "leads": [
+   "Big Boi",
+   "André 3000"
+  ]
+ },
+ "Creed": {
+  "members": [
+   [
+    "Scott Stapp",
+    "vocals"
+   ],
+   [
+    "Mark Tremonti",
+    "guitar"
+   ],
+   [
+    "Scott Phillips",
+    "drums"
+   ],
+   [
+    "Brian Marshall",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Scott Stapp"
+  ]
+ },
+ "Nickelback": {
+  "members": [
+   [
+    "Chad Kroeger",
+    "vocals, guitar"
+   ],
+   [
+    "Ryan Peake",
+    "guitar"
+   ],
+   [
+    "Mike Kroeger",
+    "bass"
+   ],
+   [
+    "Daniel Adair",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Chad Kroeger"
+  ]
+ },
+ "Hootie & the Blowfish": {
+  "members": [
+   [
+    "Darius Rucker",
+    "vocals"
+   ],
+   [
+    "Mark Bryan",
+    "guitar"
+   ],
+   [
+    "Dean Felber",
+    "bass"
+   ],
+   [
+    "Jim Sonefeld",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Darius Rucker"
+  ]
+ },
+ "Beastie Boys": {
+  "members": [
+   [
+    "Ad-Rock",
+    "rap"
+   ],
+   [
+    "Mike D",
+    "rap"
+   ],
+   [
+    "MCA",
+    "rap"
+   ]
+  ],
+  "leads": [
+   "Ad-Rock",
+   "Mike D"
+  ]
+ },
+ "LMFAO": {
+  "members": [
+   [
+    "Redfoo",
+    "vocals, producer"
+   ],
+   [
+    "Sky Blu",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Redfoo",
+   "Sky Blu"
+  ]
+ },
+ "Florida Georgia Line": {
+  "members": [
+   [
+    "Tyler Hubbard",
+    "vocals"
+   ],
+   [
+    "Brian Kelley",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Tyler Hubbard",
+   "Brian Kelley"
+  ]
+ },
+ "Lady A": {
+  "members": [
+   [
+    "Hillary Scott",
+    "vocals"
+   ],
+   [
+    "Charles Kelley",
+    "vocals"
+   ],
+   [
+    "Dave Haywood",
+    "guitar, piano"
+   ]
+  ],
+  "leads": [
+   "Hillary Scott"
+  ]
+ },
+ "Train": {
+  "members": [
+   [
+    "Pat Monahan",
+    "vocals"
+   ],
+   [
+    "Jimmy Stafford",
+    "guitar"
+   ],
+   [
+    "Rob Hotchkiss",
+    "guitar"
+   ],
+   [
+    "Charlie Colin",
+    "bass"
+   ],
+   [
+    "Scott Underwood",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Pat Monahan"
+  ]
+ },
+ "Macklemore & Ryan Lewis": {
+  "members": [
+   [
+    "Macklemore",
+    "rap"
+   ],
+   [
+    "Ryan Lewis",
+    "producer"
+   ]
+  ],
+  "leads": [
+   "Macklemore",
+   "Ryan Lewis"
+  ]
+ },
+ "Awolnation": {
+  "members": [
+   [
+    "Aaron Bruno",
+    "vocals"
+   ],
+   [
+    "Isaac Carpenter",
+    "drums"
+   ],
+   [
+    "Christopher Thorn",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Aaron Bruno"
+  ]
+ },
+ "OneRepublic": {
+  "members": [
+   [
+    "Ryan Tedder",
+    "vocals"
+   ],
+   [
+    "Zach Filkins",
+    "guitar"
+   ],
+   [
+    "Drew Brown",
+    "guitar"
+   ],
+   [
+    "Brent Kutzle",
+    "bass, cello"
+   ],
+   [
+    "Eddie Fisher",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Ryan Tedder"
+  ]
+ },
+ "The Chainsmokers": {
+  "members": [
+   [
+    "Drew Taggart",
+    "producer, vocals"
+   ],
+   [
+    "Alex Pall",
+    "producer"
+   ]
+  ],
+  "leads": [
+   "Drew Taggart",
+   "Alex Pall"
+  ]
+ },
+ "The Neighbourhood": {
+  "members": [
+   [
+    "Jesse Rutherford",
+    "vocals"
+   ],
+   [
+    "Jeremy Freedman",
+    "guitar"
+   ],
+   [
+    "Zach Abels",
+    "guitar"
+   ],
+   [
+    "Mikey Margott",
+    "bass"
+   ],
+   [
+    "Brandon Fried",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Jesse Rutherford"
+  ]
+ },
+ "Foster the People": {
+  "members": [
+   [
+    "Mark Foster",
+    "vocals"
+   ],
+   [
+    "Mark Pontius",
+    "drums"
+   ],
+   [
+    "Cubbie Fink",
+    "bass"
+   ],
+   [
+    "Isom Innis",
+    "keyboards"
+   ]
+  ],
+  "leads": [
+   "Mark Foster"
+  ]
+ },
+ "Walk the Moon": {
+  "members": [
+   [
+    "Nicholas Petricca",
+    "vocals"
+   ],
+   [
+    "Kevin Ray",
+    "bass"
+   ],
+   [
+    "Sean Waugaman",
+    "drums"
+   ],
+   [
+    "Eli Maiman",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Nicholas Petricca"
+  ]
+ },
+ "Twenty One Pilots": {
+  "members": [
+   [
+    "Tyler Joseph",
+    "vocals"
+   ],
+   [
+    "Josh Dun",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Tyler Joseph"
+  ]
+ },
+ "Lukas Graham": {
+  "members": [
+   [
+    "Lukas Forchhammer",
+    "vocals"
+   ],
+   [
+    "Mark Falgren",
+    "drums"
+   ],
+   [
+    "Magnus Larsson",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Lukas Forchhammer"
+  ]
+ },
+ "Evanescence": {
+  "members": [
+   [
+    "Amy Lee",
+    "vocals, piano"
+   ],
+   [
+    "Ben Moody",
+    "guitar"
+   ],
+   [
+    "David Hodges",
+    "keyboards"
+   ],
+   [
+    "Will Hunt",
+    "drums"
+   ],
+   [
+    "Troy McLawhorn",
+    "guitar"
+   ],
+   [
+    "Emma Anzai",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Amy Lee"
+  ]
+ },
+ "Lord Huron": {
+  "members": [
+   [
+    "Ben Schneider",
+    "vocals, guitar"
+   ],
+   [
+    "Mark Barry",
+    "drums"
+   ],
+   [
+    "Miguel Briseño",
+    "bass"
+   ],
+   [
+    "Tom Renaud",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Ben Schneider"
+  ]
+ },
+ "The Fray": {
+  "members": [
+   [
+    "Isaac Slade",
+    "vocals, piano"
+   ],
+   [
+    "Joe King",
+    "guitar, vocals"
+   ],
+   [
+    "Dave Welsh",
+    "guitar"
+   ],
+   [
+    "Ben Wysocki",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Isaac Slade"
+  ]
+ },
+ "A Great Big World": {
+  "members": [
+   [
+    "Ian Axel",
+    "vocals, piano"
+   ],
+   [
+    "Chad King",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Ian Axel",
+   "Chad King"
+  ]
+ },
+ "Dan + Shay": {
+  "members": [
+   [
+    "Shay Mooney",
+    "vocals"
+   ],
+   [
+    "Dan Smyers",
+    "vocals, producer"
+   ]
+  ],
+  "leads": [
+   "Shay Mooney",
+   "Dan Smyers"
+  ]
+ },
+ "Majid Jordan": {
+  "members": [
+   [
+    "Majid Al Maskati",
+    "vocals"
+   ],
+   [
+    "Jordan Ullman",
+    "producer"
+   ]
+  ],
+  "leads": [
+   "Majid Al Maskati",
+   "Jordan Ullman"
+  ]
+ },
+ "Fall Out Boy": {
+  "members": [
+   [
+    "Patrick Stump",
+    "vocals, guitar"
+   ],
+   [
+    "Pete Wentz",
+    "bass"
+   ],
+   [
+    "Joe Trohman",
+    "guitar"
+   ],
+   [
+    "Andy Hurley",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Patrick Stump"
+  ]
+ },
+ "Fun": {
+  "members": [
+   [
+    "Nate Ruess",
+    "vocals"
+   ],
+   [
+    "Jack Antonoff",
+    "guitar"
+   ],
+   [
+    "Andrew Dost",
+    "multi-instrumentalist"
+   ]
+  ],
+  "leads": [
+   "Nate Ruess"
+  ]
+ },
+ "Goo Goo Dolls": {
+  "members": [
+   [
+    "John Rzeznik",
+    "vocals, guitar"
+   ],
+   [
+    "Robby Takac",
+    "bass"
+   ],
+   [
+    "Mike Malinin",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "John Rzeznik"
+  ]
+ },
+ "Glass Animals": {
+  "members": [
+   [
+    "Dave Bayley",
+    "vocals, guitar"
+   ],
+   [
+    "Drew MacFarlane",
+    "guitar"
+   ],
+   [
+    "Edmund Irwin-Singer",
+    "bass"
+   ],
+   [
+    "Joe Seaward",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Dave Bayley"
+  ]
+ },
+ "Magic!": {
+  "members": [
+   [
+    "Nasri",
+    "vocals"
+   ],
+   [
+    "Mark Pellizzer",
+    "guitar"
+   ],
+   [
+    "Ben Spivak",
+    "bass"
+   ],
+   [
+    "Alex Tanas",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Nasri"
+  ]
+ },
+ "Major Lazer": {
+  "members": [
+   [
+    "Diplo",
+    "producer"
+   ],
+   [
+    "Switch",
+    "producer"
+   ],
+   [
+    "Walshy Fire",
+    "producer"
+   ],
+   [
+    "Jillionaire",
+    "DJ"
+   ],
+   [
+    "Ape Drums",
+    "producer"
+   ]
+  ],
+  "leads": [
+   "Diplo"
+  ]
+ },
+ "Bastille": {
+  "members": [
+   [
+    "Dan Smith",
+    "vocals"
+   ],
+   [
+    "Kyle Simmons",
+    "keyboards"
+   ],
+   [
+    "Will Farquarson",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Dan Smith"
+  ]
+ },
+ "Panic! at the Disco": {
+  "members": [
+   [
+    "Brendon Urie",
+    "vocals"
+   ],
+   [
+    "Ryan Ross",
+    "guitar"
+   ],
+   [
+    "Spencer Smith",
+    "drums"
+   ],
+   [
+    "Jon Walker",
+    "bass"
+   ],
+   [
+    "Dallon Weekes",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Brendon Urie"
+  ]
+ },
+ "Rae Sremmurd": {
+  "members": [
+   [
+    "Swae Lee",
+    "vocals, rap"
+   ],
+   [
+    "Slim Jxmmi",
+    "rap"
+   ]
+  ],
+  "leads": [
+   "Swae Lee",
+   "Slim Jxmmi"
+  ]
+ },
+ "System of a Down": {
+  "members": [
+   [
+    "Serj Tankian",
+    "vocals"
+   ],
+   [
+    "Daron Malakian",
+    "guitar"
+   ],
+   [
+    "Shavo Odadjian",
+    "bass"
+   ],
+   [
+    "John Dolmayan",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Serj Tankian"
+  ]
+ },
+ "The All-American Rejects": {
+  "members": [
+   [
+    "Tyson Ritter",
+    "vocals, bass"
+   ],
+   [
+    "Nick Wheeler",
+    "guitar"
+   ],
+   [
+    "Mike Kennerty",
+    "guitar"
+   ],
+   [
+    "Chris Gaylor",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Tyson Ritter"
+  ]
+ },
+ "The Band Perry": {
+  "members": [
+   [
+    "Kimberly Perry",
+    "vocals"
+   ],
+   [
+    "Reid Perry",
+    "bass"
+   ],
+   [
+    "Neil Perry",
+    "mandolin, drums"
+   ]
+  ],
+  "leads": [
+   "Kimberly Perry"
+  ]
+ },
+ "The Killers": {
+  "members": [
+   [
+    "Brandon Flowers",
+    "vocals"
+   ],
+   [
+    "Dave Keuning",
+    "guitar"
+   ],
+   [
+    "Mark Stoermer",
+    "bass"
+   ],
+   [
+    "Ronnie Vannucci Jr.",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Brandon Flowers"
+  ]
+ },
+ "Three Days Grace": {
+  "members": [
+   [
+    "Adam Gontier",
+    "vocals, guitar"
+   ],
+   [
+    "Neil Sanderson",
+    "drums"
+   ],
+   [
+    "Brad Walst",
+    "bass"
+   ],
+   [
+    "Barry Stock",
+    "guitar"
+   ],
+   [
+    "Matt Walst",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Adam Gontier"
+  ]
+ },
+ "No Doubt": {
+  "members": [
+   [
+    "Gwen Stefani",
+    "vocals"
+   ],
+   [
+    "Tony Kanal",
+    "bass"
+   ],
+   [
+    "Tom Dumont",
+    "guitar"
+   ],
+   [
+    "Adrian Young",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Gwen Stefani"
+  ]
+ },
+ "Matchbox Twenty": {
+  "members": [
+   [
+    "Rob Thomas",
+    "vocals"
+   ],
+   [
+    "Kyle Cook",
+    "guitar"
+   ],
+   [
+    "Paul Doucette",
+    "drums"
+   ],
+   [
+    "Brian Yale",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Rob Thomas"
+  ]
+ },
+ "TLC": {
+  "members": [
+   [
+    "T-Boz",
+    "vocals"
+   ],
+   [
+    "Left Eye",
+    "rap"
+   ],
+   [
+    "Chilli",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "T-Boz",
+   "Chilli",
+   "Left Eye"
+  ]
+ },
+ "Sublime": {
+  "members": [
+   [
+    "Bradley Nowell",
+    "vocals, guitar"
+   ],
+   [
+    "Eric Wilson",
+    "bass"
+   ],
+   [
+    "Bud Gaugh",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Bradley Nowell"
+  ]
+ },
+ "The Smashing Pumpkins": {
+  "members": [
+   [
+    "Billy Corgan",
+    "vocals, guitar"
+   ],
+   [
+    "James Iha",
+    "guitar"
+   ],
+   [
+    "Jimmy Chamberlin",
+    "drums"
+   ],
+   [
+    "D'arcy Wretzky",
+    "bass"
+   ]
+  ],
+  "leads": [
+   "Billy Corgan"
+  ]
+ },
+ "Migos": {
+  "members": [
+   [
+    "Quavo",
+    "rap"
+   ],
+   [
+    "Offset",
+    "rap"
+   ],
+   [
+    "Takeoff",
+    "rap"
+   ]
+  ],
+  "leads": [
+   "Quavo",
+   "Offset",
+   "Takeoff"
+  ]
+ },
+ "Fugees": {
+  "members": [
+   [
+    "Lauryn Hill",
+    "vocals, rap"
+   ],
+   [
+    "Wyclef Jean",
+    "vocals, guitar"
+   ],
+   [
+    "Pras",
+    "rap"
+   ]
+  ],
+  "leads": [
+   "Lauryn Hill",
+   "Wyclef Jean"
+  ]
+ },
+ "One Direction": {
+  "members": [
+   [
+    "Harry Styles",
+    "vocals"
+   ],
+   [
+    "Zayn Malik",
+    "vocals"
+   ],
+   [
+    "Niall Horan",
+    "vocals, guitar"
+   ],
+   [
+    "Liam Payne",
+    "vocals"
+   ],
+   [
+    "Louis Tomlinson",
+    "vocals"
+   ]
+  ],
+  "leads": [
+   "Harry Styles"
+  ]
+ },
+ "Aerosmith": {
+  "members": [
+   [
+    "Steven Tyler",
+    "vocals"
+   ],
+   [
+    "Joe Perry",
+    "guitar"
+   ],
+   [
+    "Tom Hamilton",
+    "bass"
+   ],
+   [
+    "Joey Kramer",
+    "drums"
+   ],
+   [
+    "Brad Whitford",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Steven Tyler"
+  ]
+ },
+ "Genesis": {
+  "members": [
+   [
+    "Phil Collins",
+    "vocals, drums"
+   ],
+   [
+    "Peter Gabriel",
+    "vocals"
+   ],
+   [
+    "Mike Rutherford",
+    "guitar, bass"
+   ],
+   [
+    "Tony Banks",
+    "keyboards"
+   ],
+   [
+    "Steve Hackett",
+    "guitar"
+   ]
+  ],
+  "leads": [
+   "Phil Collins"
+  ]
+ },
+ "Alter Bridge": {
+  "members": [
+   [
+    "Myles Kennedy",
+    "vocals, guitar"
+   ],
+   [
+    "Mark Tremonti",
+    "guitar"
+   ],
+   [
+    "Brian Marshall",
+    "bass"
+   ],
+   [
+    "Scott Phillips",
+    "drums"
+   ]
+  ],
+  "leads": [
+   "Myles Kennedy"
+  ]
+ }
+}
