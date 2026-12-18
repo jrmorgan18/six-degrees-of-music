@@ -23,12 +23,13 @@ GitHub Pages serves the `docs` folder on the `main` branch. Run `npm test` and `
 
 ## How it works
 
-- **Starting point.** All 803 musicians and 129 bands can start a game. The picker has collections to browse and a search. The choice is saved in the browser and applies to Play, Guess, Versus, and Explore. A route that starts from a band goes to one of its musicians first, and every step after that is person to person.
+- **Starting point.** All 934 musicians and 164 bands can start a game. The picker has collections to browse and a search. The choice is saved in the browser and applies to Play, Guess, Versus, and Explore. A route that starts from a band goes to one of its musicians first, and every step after that is person to person.
 - **Difficulty.** Easy, Medium, and Hard targets are 2, 3, and 4 steps from the start. Legendary covers 5 and up, because some pairs are as far as 9 steps apart.
 - **Targets.** Changing the start keeps the difficulty and draws a new target. A target chosen by hand stays, as long as it is at least two steps away.
 - **Daily.** Everyone gets the same start and target for a date, always two to five steps apart. It changes at midnight on the player’s own clock, and the first finished try is the one that counts.
 - **Challenges.** A shared link opens the same start and target with the score to beat. Daily links carry only the date, so they give nothing away. Scores in links are on the honor system, because the game has no server.
 - **Scoring.** Scores start at 1,000. Each step over par costs 90 points, each hint 120, each undo 60, and every five seconds 5, up to 300 for time.
+- **Map.** Every musician sits in a circle for their genre, sized by how many connections they have. Choosing a genre zooms in, and choosing a musician lights up their links. The list beside the map ranks the most connected musicians overall or in one genre, counting links inside that genre or links to anyone.
 - **Blocked links.** Any connection can be blocked for practice from its information panel. Scores with blocks stay out of personal bests.
 
 ## Music data
@@ -44,6 +45,8 @@ GitHub Pages serves the `docs` folder on the `main` branch. Run `npm test` and `
 ```
 
 The target must be two to five steps from the start, which `npm test` checks. Adding musicians or connections can change the Daily puzzles that aren’t set by hand, including today’s.
+
+`genres.json` puts each musician in one genre for the map. The genres are a judgment call, since plenty of musicians fit more than one, and the links come from the data. To move someone, cut their id from one list and paste it in another. `npm test` fails if a musician is missing or listed twice, so a newly added artist needs a genre too.
 
 ## Photos
 

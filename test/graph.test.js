@@ -51,6 +51,19 @@ test('a band-to-band edge never creates a step or joins separate rosters', () =>
   assert.equal(shortestPath(breadthFirst(adjacency, 'b-left'), 'p-right'), null);
 });
 
+test('bandmates are explained by their band before a direct link or a band one of them only recorded with', () => {
+  const { adjacency } = buildGraph({
+    nodes: [person('p-a'), person('p-b'), band('b-aaa'), band('b-zzz')],
+    edges: [
+      edge('p-a', 'b-aaa', 'recorded_with'), edge('p-b', 'b-aaa', 'recorded_with'),
+      edge('p-a', 'b-zzz', 'member_of'), edge('p-b', 'b-zzz', 'member_of'),
+      edge('p-a', 'p-b', 'performed_with'),
+    ],
+  });
+  assert.equal(graph.adjacency.get('p-b-la-fleck').get('p-victor-wooten')[0].band.id, 'b-bela-fleck-and-the-flecktones');
+  assert.deepEqual(adjacency.get('p-a').get('p-b').map(reason => reason.band?.id ?? reason.kind), ['b-zzz', 'direct', 'b-aaa']);
+});
+
 test('a route can start at a band and never pass through one', () => {
   const { adjacency, starts } = buildGraph({
     nodes: [person('p-a'), person('p-b'), person('p-c'), band('b-one'), band('b-two'), band('b-empty')],

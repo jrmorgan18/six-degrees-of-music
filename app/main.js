@@ -4,6 +4,8 @@ import {
   formatTime, levelFor, levelSteps, localDate, moveFeel, pathFeels, profileKey, readLink, shareText, startKey, themeKey, undoCost, undoCount,
 } from './game.js';
 import { icon } from './icons.js';
+import { createMapView } from './map-view.js';
+import { buildNetworks, genrePairs, linkedGenres, rankArtists } from './networks.js';
 import { completePathTurn, correctGuess, fairLines, games, lockGuess, makeQuestion, newMatch, nextQuestion, startTurn } from './versus.js';
 
 const root = document.querySelector('#game');
@@ -13,7 +15,7 @@ const dialog = document.querySelector('#dialog');
 const announcement = document.querySelector('#announcement');
 const statsButton = document.querySelector('#stats-button');
 const themeButton = document.querySelector('#theme-button');
-const modes = { play: 'Play', daily: 'Daily', guess: 'Guess', versus: 'Versus', explore: 'Explore' };
+const modes = { play: 'Play', daily: 'Daily', guess: 'Guess', versus: 'Versus', explore: 'Explore', map: 'Map' };
 const edgeLabels = { member_of: 'Band member', performed_with: 'Performed with', recorded_with: 'Recorded with' };
 const rosterLabels = { member_of: 'Band member', performed_with: 'Performed with the band', recorded_with: 'Recorded with the band' };
 const directLabels = { member_of: 'Direct connection', performed_with: 'Played with directly', recorded_with: 'Recorded together' };
@@ -58,6 +60,10 @@ let connectionsQuery = '';
 let exploreQuery = '';
 let targetQuery = '';
 let explored;
+let networks;
+let mapView;
+const mapPage = 10;
+const mapState = { genre: null, person: null, scope: 'inside', query: '', limit: mapPage };
 let profile = readProfile();
 
 function readProfile() {
@@ -97,6 +103,7 @@ function applyTheme(value) {
   themeButton.setAttribute('aria-label', label);
   themeButton.title = label;
   themeButton.innerHTML = icon(value === 'light' ? 'moon' : 'sun');
+  mapView?.recolor();
 }
 
 function updateStatsButton() {
@@ -670,12 +677,144 @@ function renderExplore() {
           ${levelFor(parFor(explored)) ? action('Try this target', 'play-explored', 'right') : ''}
           ${action('Start from here', 'start-explored', 'play')}
         </div>`}
+        ${graph.people.has(explored) ? `<div class="explore-actions">${action('Show on the map', 'map-explored', 'map')}</div>` : ''}
       </div>
       ${connectionsCard(explored, true)}
     </div>
   </div>`;
   updateExploreResults();
   updateConnections();
+}
+
+const genreLabel = id => networks.genres.get(id).label;
+const linkCount = count => `${count} ${count === 1 ? 'connection' : 'connections'}`;
+
+// With a genre chosen, the list can count links inside that genre or links to anyone.
+function mapRanking() {
+  const { genre, scope } = mapState;
+  if (!genre) return rankArtists(graph.people.keys(), networks.total, name);
+  const inside = id => networks.inside.get(id);
+  const { artists } = networks.genres.get(genre);
+  return scope === 'inside' ? rankArtists(artists, inside, name, networks.total) : rankArtists(artists, networks.total, name, inside);
+}
+
+const bar = (count, most) => `<span class="rank-bar" aria-hidden="true"><span style="width:${Math.max(1.5, count / most * 100)}%"></span></span>`;
+
+const personRow = (id, before, below, after) =>
+  `<li><button type="button" class="rank-row" data-action="map-person" data-id="${escapeHtml(id)}">
+    ${before}${avatar(id, 'small')}<span class="rank-name"><span>${escapeHtml(name(id))}</span>${below}</span>${after}</button></li>`;
+
+const rankRow = ({ id, count, rank }, most) => personRow(id, `<span class="rank-number"><span class="sr-only">Number </span>${rank}</span>`,
+  bar(count, most), `<strong>${count}<span class="sr-only"> ${count === 1 ? 'connection' : 'connections'}</span></strong>`);
+
+function genreRows(links, rowLabel = ({ id }) => escapeHtml(genreLabel(id))) {
+  const most = links[0]?.count;
+  return `<ul class="genre-links">${links.map(link => {
+    const content = `<span class="rank-name"><span>${rowLabel(link)}</span>${bar(link.count, most)}</span><strong>${link.count}</strong>`;
+    return `<li>${link.id ? `<button type="button" class="rank-row" data-action="map-genre" data-id="${link.id}">${content}</button>`
+      : `<div class="rank-row">${content}</div>`}</li>`;
+  }).join('')}</ul>`;
+}
+
+function updateMapRanking() {
+  const ranking = mapRanking();
+  const matching = ranking.filter(({ id }) => matchesName(graph.people.get(id).searchKey, mapState.query));
+  document.querySelector('#map-results').innerHTML = matching.length
+    ? `<ol class="rank-list">${matching.slice(0, mapState.limit).map(entry => rankRow(entry, ranking[0].count || 1)).join('')}</ol>
+      ${matching.length > mapState.limit ? action('Show more', 'map-more', null, 'text-button') : ''}`
+    : '<p class="empty-state">No musicians match that search.</p>';
+}
+
+function mapRankingPanel() {
+  const { genre, scope, query } = mapState;
+  const links = genre ? linkedGenres(networks, genre) : genrePairs(networks);
+  const label = genre ? escapeHtml(genreLabel(genre)) : 'all genres';
+  return `<div class="connections-head">
+      <div><h2 id="map-panel-title" tabindex="-1">Most connected</h2><p>In <strong>${label}</strong></p></div>
+      <span class="count">${genre ? networks.genres.get(genre).artists.length : graph.people.size} musicians</span>
+    </div>
+    ${genre ? `<div class="map-scope" role="group" aria-label="Which connections to count">
+      ${[['inside', 'Inside this genre'], ['all', 'With anyone']].map(([id, text]) =>
+        `<button type="button" class="button" data-action="map-scope" data-id="${id}" aria-pressed="${scope === id}">${text}</button>`).join('')}
+    </div>` : ''}
+    ${searchField('map-search', 'Find a musician', query, 'Find a musician…')}
+    <div id="map-results"></div>
+    ${links.length ? `<h3>${genre ? `Where ${label} links to` : 'Strongest links between genres'}</h3>
+    ${genre ? genreRows(links.slice(0, 5)) : genreRows(links.slice(0, 5).map(({ from, to, count }) => ({ pair: [from, to], count })),
+    ({ pair }) => pair.map(id => escapeHtml(genreLabel(id))).join(' ↔ '))}` : ''}`;
+}
+
+function mapPersonPanel() {
+  const { person } = mapState;
+  const genre = networks.genreOf.get(person);
+  const links = graph.adjacency.get(person);
+  const rankIn = ranking => ranking.find(({ id }) => id === person).rank;
+  const overall = rankIn(rankArtists(graph.people.keys(), networks.total, name));
+  const inGenre = networks.inside.get(person) ? `No. ${rankIn(rankArtists(networks.genres.get(genre).artists, id => networks.inside.get(id), name))}` : 'No links';
+  const byGenre = new Map();
+  for (const id of links.keys()) byGenre.set(networks.genreOf.get(id), (byGenre.get(networks.genreOf.get(id)) ?? 0) + 1);
+  const friends = rankArtists(links.keys(), networks.total, name);
+  return `${action('Most connected', 'map-back', 'left', 'text-button map-back')}
+    <div class="map-person">${avatar(person, 'large')}<div><h2 id="map-panel-title" tabindex="-1">${escapeHtml(name(person))}</h2>
+      <p>${escapeHtml(genreLabel(genre))}</p></div></div>
+    <ul class="map-facts">
+      <li><strong>${links.size}</strong><span>${links.size === 1 ? 'connection' : 'connections'}</span></li>
+      <li><strong>No. ${overall}</strong><span>of all ${graph.people.size}</span></li>
+      <li><strong>${inGenre}</strong><span>inside ${escapeHtml(genreLabel(genre))}</span></li>
+    </ul>
+    <div class="explore-actions">${action('Open in Explore', 'explore-mapped', 'explore')}${person === start ? '' : action('Start from here', 'start-mapped', 'play')}</div>
+    <h3>Connections by genre</h3>
+    ${genreRows([...byGenre].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count))}
+    <h3>Connected to</h3>
+    <ul class="rank-list">${friends.slice(0, mapState.limit).map(({ id }) =>
+      personRow(id, '', `<small>${escapeHtml(reasonLabel(links.get(id)[0]))}</small>`, icon('right'))).join('')}</ul>
+    ${friends.length > mapState.limit ? action('Show more', 'map-more', null, 'text-button') : ''}`;
+}
+
+function updateMapPanel() {
+  document.querySelector('#map-genre').value = mapState.genre ?? '';
+  document.querySelector('#map-panel').innerHTML = mapState.person ? mapPersonPanel() : mapRankingPanel();
+  if (!mapState.person) updateMapRanking();
+}
+
+// The map's hover label. It leads with the count, or with the shared band when a musician is already chosen.
+function describeSpot({ person, genre }, shown) {
+  if (genre) return [genreLabel(genre), `${networks.genres.get(genre).artists.length} musicians`];
+  const reason = shown.person && linksFor(shown.person, person)?.[0];
+  return [name(person), reason ? reasonLabel(reason) : `${linkCount(networks.total(person))} · ${genreLabel(networks.genreOf.get(person))}`];
+}
+
+function showOnMap(change, { move = true, focus = true } = {}) {
+  Object.assign(mapState, { person: null, query: '', limit: mapPage }, change);
+  const { genre, person } = mapState;
+  updateMapPanel();
+  mapView.show({ genre, person }, move);
+  announce(person ? `${name(person)}. ${linkCount(networks.total(person))}.` : `Most connected in ${genre ? genreLabel(genre) : 'all genres'}.`);
+  if (focus) focusOn('#map-panel-title');
+}
+
+function renderMap() {
+  if (!mapView) {
+    mapView = createMapView({
+      graph, networks, photos, sheets: photoSheets, initials, describe: describeSpot,
+      onPerson: person => showOnMap({ person }, { move: 'if-hidden', focus: false }),
+      onGenre: genre => showOnMap({ genre }, { focus: false }),
+      onClear: () => showOnMap({ genre: mapState.person ? mapState.genre : null }, { move: !mapState.person, focus: false }),
+    });
+    mapView.show({ genre: mapState.genre, person: mapState.person });
+  }
+  root.innerHTML = `<div class="mode-shell wide map-shell">
+    ${heading('The music map', `All ${graph.people.size} musicians, grouped by genre. Bigger circles have more connections.`, 'h1',
+    `<label class="map-filter">Genre <select id="map-genre"><option value="">All genres</option>
+      ${[...networks.genres.values()].map(({ id, label, artists }) => `<option value="${id}">${escapeHtml(label)} (${artists.length})</option>`).join('')}
+    </select></label>`)}
+    <div class="map-grid">
+      <div id="map-slot"></div>
+      <section class="card connections map-panel" id="map-panel" aria-labelledby="map-panel-title"></section>
+    </div>
+  </div>`;
+  document.querySelector('#map-slot').replaceWith(mapView.element);
+  updateMapPanel();
 }
 
 function render() {
@@ -688,6 +827,7 @@ function render() {
   if (mode === 'guess') renderGuess();
   else if (mode === 'versus') renderVersus();
   else if (mode === 'explore') renderExplore();
+  else if (mode === 'map') renderMap();
   else renderRound();
 }
 
@@ -718,6 +858,7 @@ function showHelp() {
   <p>Par is the shortest route. Your score starts at 1,000, with 90 points off for each step over par and 5 points off for every 5 seconds, up to a 300-point time penalty. The clock starts with your first move or hint.</p>
   <p>The Daily puzzle has the same start and target for everyone. It changes at midnight where you are, and only your first try counts. Solve it on consecutive days to build your streak. Finish any round and tap Challenge someone to send a link to the same puzzle with your score to beat.</p>
   <p>Tap the information icon beside a connection to see its evidence. In Play or Explore, that panel can also block a link for practice, which starts a new attempt at your current target.</p>
+  <p>The Map shows every musician by genre and ranks who has the most connections, overall and inside each genre.</p>
   <p>In Over / Under, guess which side of the line the shortest path falls on. Open Versus to play a guessing game or a Path Duel with someone on the same device.</p>`);
 }
 
@@ -1120,12 +1261,44 @@ const handlers = {
     document.querySelector('#people-search').value = '';
     updateExploreResults();
   },
+  'map-person': button => showOnMap({ person: button.dataset.id }),
+  'map-genre': button => showOnMap({ genre: button.dataset.id }),
+  'map-back': () => showOnMap({}),
+  'map-scope': button => {
+    mapState.scope = button.dataset.id;
+    mapState.limit = mapPage;
+    updateMapPanel();
+    focusOn(`[data-action="map-scope"][data-id="${mapState.scope}"]`);
+  },
+  'map-more': () => {
+    const shown = mapState.limit;
+    mapState.limit += mapPage * 2;
+    if (mapState.person) updateMapPanel();
+    else updateMapRanking();
+    document.querySelectorAll('.rank-list .rank-row')[shown].focus();
+  },
+  'map-explored': () => {
+    openMode('map');
+    showOnMap({ genre: null, person: explored });
+  },
+  'explore-mapped': () => {
+    explored = mapState.person;
+    openMode('explore');
+  },
+  'start-mapped': () => {
+    changeStart(mapState.person);
+    showPlay();
+  },
   share: copyResult,
 };
 
-function showPlay() {
-  history.pushState(null, '', '#play');
+function openMode(next) {
+  history.pushState(null, '', `#${next}`);
   changeMode();
+}
+
+function showPlay() {
+  openMode('play');
   focusOn('#mode-heading');
   document.querySelector('#mode-heading').scrollIntoView({ block: 'start' });
 }
@@ -1181,9 +1354,16 @@ root.addEventListener('input', event => {
   } else if (event.target.id === 'people-search') {
     exploreQuery = event.target.value;
     updateExploreResults();
+  } else if (event.target.id === 'map-search') {
+    mapState.query = event.target.value;
+    mapState.limit = mapPage;
+    updateMapRanking();
   } else if (event.target.name === 'player-0' || event.target.name === 'player-1') {
     matchSetup.players[Number(event.target.name.at(-1))] = event.target.value;
   }
+});
+root.addEventListener('change', event => {
+  if (event.target.id === 'map-genre') showOnMap({ genre: event.target.value || null }, { focus: false });
 });
 root.addEventListener('submit', event => {
   if (event.target.id !== 'match-setup') return;
@@ -1228,12 +1408,13 @@ mode = readMode()?.mode ?? 'play';
 render();
 
 try {
-  const [base, expansion, pictures] = await Promise.all(['graph.json', 'encores.json', 'images.json'].map(async file => {
+  const [base, expansion, pictures, { genres }] = await Promise.all(['graph.json', 'encores.json', 'images.json', 'genres.json'].map(async file => {
     const response = await fetch(new URL(`../${file}`, import.meta.url));
     if (!response.ok) throw new Error(`Data request failed for ${file}: ${response.status}`);
     return response.json();
   }));
   graph = buildGraph({ nodes: [...base.nodes, ...expansion.nodes], edges: [...base.edges, ...expansion.edges] });
+  networks = buildNetworks(graph, genres);
   photos = pictures.photos;
   photoSheets = pictures.sheets;
   treeFrom = cachedTrees(graph.adjacency);

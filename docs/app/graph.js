@@ -69,11 +69,18 @@ export function buildGraph(data) {
     return new Set(publicOrConfirmed.map(edge => people.has(edge.from) ? edge.from : edge.to)).size < 2;
   }
 
+  // Bandmates come first, then direct links, then a band that one of them only recorded or played with.
+  function closeness(reason) {
+    if (reason.kind === 'direct') return 1;
+    const members = reason.edges.filter(edge => edge.type === 'member_of');
+    return new Set(members.map(edge => people.has(edge.from) ? edge.from : edge.to)).size === 2 ? 0 : 2;
+  }
+
   for (const [id, links] of adjacency) {
     for (const reasons of links.values()) {
       reasons.sort((a, b) =>
         Number(reliesOnWeakEvidence(a)) - Number(reliesOnWeakEvidence(b)) ||
-        Number(a.kind === 'band') - Number(b.kind === 'band') ||
+        closeness(a) - closeness(b) ||
         collator.compare(a.band?.name ?? '', b.band?.name ?? ''));
     }
     adjacency.set(id, new Map([...links].sort(([a], [b]) => collator.compare(people.get(a).name, people.get(b).name))));
